@@ -1,1 +1,1 @@
-Welcome to the iaf wiki!
+Currently all info is available in the iaf project itself which can be found [over here](https://github.com/ibissource/iaf/blob/master/README.md).
