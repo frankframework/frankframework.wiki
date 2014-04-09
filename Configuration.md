@@ -1,6 +1,6 @@
 # Setting up a watched directory for Adapters
 
-Normally all adapters are read from the Configuration.xml. You can however also specify a directory on the file system that will be watched for adapter configurations.  You can do this by added a setting like this in your` AppConstants.properties`
+Normally all adapters are read from the Configuration.xml. You can however also specify a directory on the file system that will be watched for adapter configurations.  You can do this by adding a setting like this in your` AppConstants.properties`
 
 `adapterServiceWatchedDirectory=/Users/michiel/ibis/Ibis4VoorbeeldWEB/WebContent/WEB-INF/classes/adapters`
 
