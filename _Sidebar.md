@@ -1,6 +1,3 @@
 * [[Home|ttps://github.com/ibissource/iaf/wiki]]
-  * [Installation](https://github.com/ibissource/iaf/wiki/Insatllation)
+  * [Pipes](https://github.com/ibissource/iaf/wiki/pipes)
   * 
-
-  * [lala](https://github.com/ibissource/iaf/wiki/lala)
-[[Link Text|Base64Pipe]]
