@@ -1,5 +1,5 @@
 Pipes
-* [[Adios2XmlPipe|https://ibis4example.ibissource.org/rest/ibisdoc/Adios2XmlPipe.html]]
+* [[Adios2XmlPipe|Base64Pipe]]
 * [[ApiPrincipalPipe|https://ibis4example.ibissource.org/rest/ibisdoc/ApiPrincipalPipe.html]]
 * [[ApiSoapWrapperPipe|https://ibis4example.ibissource.org/rest/ibisdoc/ApiSoapWrapperPipe.html]]
 * [[ApiStreamPipe|https://ibis4example.ibissource.org/rest/ibisdoc/ApiStreamPipe.html]]
