@@ -1,6 +1,6 @@
 Pipes
-    * [[Adios2XmlPipe|Adios2XmlPipe]]
-    * [[ApiPrincipalPipe|ApiPrincipalPipe]]
+* [[Adios2XmlPipe|Adios2XmlPipe]]
+* [[ApiPrincipalPipe|ApiPrincipalPipe]]
     * [[ApiSoapWrapperPipe|ApiSoapWrapperPipe]]
     * [[ApiStreamPipe|ApiStreamPipe]]
     * [[ApiWsdlXmlValidatorPipe|ApiWsdlXmlValidatorPipe]]
