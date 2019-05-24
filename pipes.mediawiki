@@ -1,6 +1,4 @@
 Pipes
-
-    * [Pipes](https://github.com/ibissource/iaf/wiki/pipes)
     * [[Adios2XmlPipe|Adios2XmlPipe]]
     * [[ApiPrincipalPipe|ApiPrincipalPipe]]
     * [[ApiSoapWrapperPipe|ApiSoapWrapperPipe]]
