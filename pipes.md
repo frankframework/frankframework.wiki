@@ -73,7 +73,7 @@ Pipes
     * [[RemoveCacheKeyPipe|RemoveCacheKeyPipe]]
     * [[RemoveFromSessionPipe|RemoveFromSessionPipe]]
     * [[ReplacerPipe|ReplacerPipe]]
-    * [[ResultSetIteratingPipe|ResultSetIteratingPipe]]
+    * [[ResultSetIteratingPipe|ResultSetIteratingPipe]][llalal](lalaPipe)
     * [[RhinoPipe|RhinoPipe]]
     * [[ScanTibcoSolutionPipe|ScanTibcoSolutionPipe]]
     * [[SenderPipe|SenderPipe]]
