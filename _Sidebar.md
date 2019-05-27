@@ -1,2 +1,4 @@
-* [[Home|Https://github.com/ibissource/iaf/wiki]]
-  * [Pipes](https://github.com/ibissource/iaf/wiki/pipes)
+* [Home](https://github.com/ibissource/iaf/wiki)
+  * [[Listeners|listeners]]
+  * [[Pipes|pipes]]
+  * [[Senders|senders]]
