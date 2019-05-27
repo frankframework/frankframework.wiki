@@ -1,6 +1,4 @@
-example dummy file lorum ipsum
-
-# Test
+# Base64Pipe
 
 lorum ipsum
 lorum ipsum
