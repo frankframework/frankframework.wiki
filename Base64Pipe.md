@@ -23,14 +23,11 @@ lorum ipsum
 lorum ipsum
 lorum ipsum
 
-# Test
+# Description
 
-lorum ipsum
-lorum ipsum
-lorum ipsum
-lorum ipsum
+See IbisDoc [IbisDoc](https://ibis4example.ibissource.org/rest/ibisdoc/Base64Pipe.html)
 
-# Test
+# Examples
 
 lorum ipsum
 lorum ipsum
