@@ -1,5 +1,3 @@
-# Json2XmlValidator
-
 If you receive a json message and want to validate this against an XSD, or even convert it to XML (via XSD validation), you can use the Json2XmlValidator.
 
 ----
@@ -24,4 +22,4 @@ Watch out, if you create a recursive reference to your element, such as:
   </xs:element>
 ```
 
-_Make sure you don't set any upper limits (maxOccurs="unbounded") op het attachment element, as this will generate an empty list_ e.q. `[[]]`
+_Make sure you don't set any upper limits (maxOccurs="unbounded") on the attachment element, as this will generate an empty list_ e.q. `[[]]`
