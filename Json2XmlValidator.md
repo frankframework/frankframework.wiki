@@ -6,6 +6,7 @@ By setting certain attributes (such as minOccurs and maxOccurs) you can specify 
 
 Recursive reference, example:
 ```
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <xs:element name="attachments">
     <xs:complexType>
       <xs:sequence>
@@ -20,6 +21,64 @@ Recursive reference, example:
       </xs:sequence>
     </xs:complexType>
   </xs:element>
+
+  <xs:element name="root">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element type="xs:string" name="name"/>
+        <xs:element ref="attachments" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
 ```
 
 When you set an upper limits (eq. maxOccurs="larger then 1") on the attachment reference, element itself become a list as well. This might give unexpected results; `[[...]]`
+
+XML:
+```
+<root>
+  <name>test-document</name>
+  <attachments>
+    <attachment>
+      <name>test2-document</name>
+      <attachments>
+        <attachment>
+          <name>test3-document</name>
+          <attachments/>
+        </attachment>
+      </attachments>
+    </attachment>
+    <attachment>
+      <name>67850689</name>
+      <attachments/>
+    </attachment>
+    <attachment>
+      <name>60231215</name>
+      <attachments/>
+    </attachment>
+  </attachments>
+</root>
+```
+JSON:
+```
+{
+  "name": "test-document",
+  "attachments": [
+  {
+    "name": "test2-document",
+    "attachments": [
+      {
+        "name": "test3-document",
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "name": "67850689"
+  },
+  {
+    "name": "60231215"
+  }
+}
+```
