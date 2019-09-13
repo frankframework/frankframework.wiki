@@ -4,7 +4,7 @@ If you receive a JSON message and want to validate this against an XSD, or even 
 
 By setting certain attributes (such as minOccurs and maxOccurs) you can specify how the Json2XmlValidator validates and converts the JSON message. Specifying type as "xs:string" will for example map it to a string, and "xs:integer" parses the json value to an integer.
 
-Watch out, if you create a recursive reference to your element, such as:
+Recursive reference, example:
 ```
   <xs:element name="attachments">
     <xs:complexType>
@@ -22,4 +22,4 @@ Watch out, if you create a recursive reference to your element, such as:
   </xs:element>
 ```
 
-_Make sure you don't set any upper limits (maxOccurs="unbounded") on the attachment element, as this will generate an empty list_ e.q. `[[]]`
+When you set an upper limits (eq. maxOccurs="larger then 1") on the attachment reference, element itself become a list as well. This might give unexpected results; `[[...]]`
