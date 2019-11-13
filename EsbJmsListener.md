@@ -5,11 +5,12 @@
 - jmsRealm : 
 
 
-              ## listener
+               listener
 			name="ChangePhoneNumberOrMailAddress"
 			className="nl.nn.adapterframework.extensions.esb.EsbJmsListener"
 			destinationName="ESB.DeltaLloyd.BS.Cervis.1.ChangePhoneNumberOrMailAddress.1.Action"
 			lookupDestination="false"
 			messageProtocol="FF"
 			jmsRealm="qcf_tibco_esb_ff" 
+               listener
 			
