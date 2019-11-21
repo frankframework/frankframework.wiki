@@ -1,3 +1,5 @@
+The following is a simple example configuration for using the ForEachChildElementPipe:
+
 	<pipe
 		name="HelloWorlds"
 		className="nl.nn.adapterframework.pipes.ForEachChildElementPipe"
