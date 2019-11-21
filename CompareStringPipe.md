@@ -1,3 +1,5 @@
+The following is a simple example configuration for using the CompareStringPipe:
+
 	<pipe
 		name="CheckInputMessage"
 		className="nl.nn.adapterframework.pipes.CompareStringPipe"
