@@ -1,0 +1,20 @@
+<pipe
+			name="Send_message_to_Mainframe"
+			className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe"
+			storeResultInSessionKey="Response"
+		>
+			<sender
+				className="nl.nn.adapterframework.extensions.ibm.MQSender"
+				destinationName="jms/ibis4cervis_RELATIESERVICE31_Request"
+				jmsRealm="qcf"
+				replyToName="jms/ibis4cervis_RELATIESERVICE31_Response"
+				linkMethod="CORRELATIONID_FROM_MESSAGE"
+				correlationIdToHex="true"
+				correlationIdMaxLength="24"
+				synchronous="true"
+				queueConnectionFactoryName="jms/qcf"
+			/>
+			<forward name="success" path="CheckInputIsXml" />
+			<forward name="exception" path="createErrorSessionkey" />
+			
+		</pipe>
