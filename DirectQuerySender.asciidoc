@@ -1,0 +1,13 @@
+# direct
+`                        <pipe name="getExistingInputFiles"
+				className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe">
+				<sender className="nl.nn.adapterframework.jdbc.FixedQuerySender"
+					query="SELECT INPUTFILEID FROM INPUTFILES WHERE FILENAME=?{filename}"
+					queryType="select"
+					jmsRealm="jdbc"
+					useNamedParams="true">
+					<param name="filename" sessionKey="FileName" />
+				</sender>
+				<forward name="success" path="checkFileExists"/>
+			</pipe>
+`
