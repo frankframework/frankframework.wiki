@@ -1,9 +1,33 @@
-The following is a simple example configuration for using the XsltPipe:
+The XsltPipe is what you use when you want to apply transformation on data.
+It can make use of an xsl file, or an xpath.
+The xsl file, or stylesheet, is specified in the 'styleSheetName' attribute,
+but can also be variable, if you use the 'styleSheetNameSessionKey' attribute.
+If specified, it will take the path to the stylesheet out of the specified sessionKey.
 
-	<pipe
+Here's an example using an xsl file:
+	<XsltPipe
 		name="TransformXml"
-		className="nl.nn.adapterframework.pipes.XsltPipe"
-		styleSheetName="HelloWorlds/xsl/TransformationStyleSheet.xsl"
+		styleSheetName="TransformXml/xsl/TransformXml.xsl"
 		>
-		<forward name="success" path="NextPipe"/>
-	</pipe>
+		<Forward name="success" path="NextPipe"/>
+	</XsltPipe>
+
+Here's an example using an xpath:
+	<XsltPipe
+		name="SelectXml"
+		xpathExpression="testRoot/testElement"
+		>
+		<Forward name="success" path="NextPipe"/>
+	</XsltPipe>
+
+There's one more important thing to know about the XsltPipe, which is Params.
+You can use params to pass additional information to the stylesheet.
+When using params, it's important to set the 'type' attribute of the Param, so that the information can be used properly by the stylesheet.
+you can find all the possible values for attribute 'type' in the ibisdoc.: https://ibis4example.ibissource.org/iaf/ibisdoc/
+Here's an example of the XsltPipe using Params:
+	<XsltPipe name="doXslt" styleSheetName="ex3_doXslt_params/xsl/doXslt.xsl">
+		<Param name="par1" sessionKey="parameter1" type="domdoc"/>
+		<Param name="par2" sessionKey="parameter2" type="boolean"/>
+		<Forward name="success" path="EXIT"/>
+		<Forward name="failure" path="EXIT"/>
+	</XsltPipe>
