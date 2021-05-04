@@ -1,15 +1,12 @@
 The following is a simple example configuration for using the ForEachChildElementPipe:
 
-	<pipe
-		name="HelloWorlds"
-		className="nl.nn.adapterframework.pipes.ForEachChildElementPipe"
-		elementXPathExpression="/tests/test"
-		>
-		<sender
-			className="nl.nn.adapterframework.senders.IbisLocalSender"
-			javaListener="HelloWorld"
-		/>
-		<forward name="success" path="EXIT"/>
-	</pipe>
-	
-	<!--  Calls the HelloWorld adapter for every /tests/test element -->
+<pre>
+&lt;ForEachChildElementPipe name="HelloWorlds"
+	elementXPathExpression="/items/item"&gt;
+
+	&lt;IbisLocalSender
+		javaListener="HelloWorld"/&gt;
+
+	&lt;Forward name="success" path="EXIT"/&gt;
+&lt;/ForEachChildElementPipe&gt;
+</pre>
