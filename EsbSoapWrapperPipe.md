@@ -1,4 +1,6 @@
-`<inputWrapper className="nl.nn.adapterframework.extensions.esb.EsbSoapWrapperPipe"
+```
+<inputWrapper className="nl.nn.adapterframework.extensions.esb.EsbSoapWrapperPipe"
 	mode="i2t" addOutputNamespace="true">
 	<param name="destination" value="${destination.ComposeAndProduceDocument}" />
-</inputWrapper>`
+</inputWrapper>
+```
