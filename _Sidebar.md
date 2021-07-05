@@ -1,4 +1,10 @@
 * [Home](https://github.com/ibissource/iaf/wiki)
-  * [[Listeners|listeners]]
   * [[Pipes|pipes]]
   * [[Senders|senders]]
+  * [[Listeners|listeners]]
+  * [[Validators|Validators]]
+  * [[TransactionalStorages|TransactionalStorages]]
+  * [[ErrorMessageFormatters|ErrorMessageFormatters]]
+  * [[Batch|Batch]]
+  * [[Other|Other]]
+
