@@ -7,8 +7,7 @@ The XmlSwitchPipe is a useful pipe that helps to switch between different parts 
 There are some extra features to safeguard the XmlSwitchPipe:
 * 'notFoundForwardName' attribute can be used to specify what pipe to forward to when no forward was found using the previously determined value.
 * 'emptyForwardName' attribute can be used to specify what pipe to forward to when the previously determined value was empty.
-
-Finally, there's the 'storeForwardInSessionKey' attribute, which can be used to specify what sessionKey to store the forward name in.
+* Finally, there's the 'storeForwardInSessionKey' attribute, which can be used to specify what sessionKey to store the forward name in.
 
 # Examples
 The following example is an one that uses an xpath to tell if there is 1 ore more items. It will return either 'true' or 'false'. The XmlSwitchPipe will then choose the appropriate forward.
