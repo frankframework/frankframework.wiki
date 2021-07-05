@@ -6,14 +6,13 @@ Pipes
 * [[	ClassLoaders	|	ClassLoaders	]]
 * [[	CompareIntegerPipe	|	CompareIntegerPipe	]]
 * [[	CompareStringPipe	|	CompareStringPipe	]]
-* [[	Configuration	|	Configuration	]]
 * [[	CreateRestViewPipe	|	CreateRestViewPipe	]]
 * [[	CrlPipe	|	CrlPipe	]]
 * [[	DB2XMLWriter	|	DB2XMLWriter	]]
 * [[	DelaySender	|	DelaySender	]]
 * [[	DirectQuerySender	|	DirectQuerySender	]]
 * [[	EchoPipe	|	EchoPipe	]]
-* [[	ErrorMessageFormatter	|	ErrorMessageFormatter	]]
+
 * [[	EsbJmsListener	|	EsbJmsListener	]]
 * [[	EsbSoapWrapperPipe	|	EsbSoapWrapperPipe	]]
 * [[	ExceptionPipe	|	ExceptionPipe	]]
@@ -27,42 +26,40 @@ Pipes
 * [[	ForEachChildElementPipe	|	ForEachChildElementPipe	]]
 * [[	GenericMessageSendingPipe	|	GenericMessageSendingPipe	]]
 * [[	GetPrincipalPipe	|	GetPrincipalPipe	]]
-* [[	HttpSender	|	HttpSender	]]
-* [[	Ibisdoc	|	Ibisdoc	]]
+
+
 * [[	IbisLocalSender	|	IbisLocalSender	]]
 * [[	IncreaseIntegerPipe	|	IncreaseIntegerPipe	]]
 * [[	JavaScriptSender	|	JavaScriptSender	]]
-* [[	JmsTransactionalStorage	|	JmsTransactionalStorage	]]
-* [[	Job	|	Job	]]
+
+
 * [[	Json2XmlValidator	|	Json2XmlValidator	]]
 * [[	JsonPipe	|	JsonPipe	]]
-* [[	LabelFormat	|	LabelFormat	]]
+
 * [[	LdapFindGroupMembershipsPipe	|	LdapFindGroupMembershipsPipe	]]
 * [[	LdapSender	|	LdapSender	]]
 * [[	LogSender	|	LogSender	]]
 * [[	MailSender	|	MailSender	]]
-* [[	MailSenderOld	|	MailSenderOld	]]
+
 * [[	MailSenderPipe	|	MailSenderPipe	]]
 * [[	MessageStoreListener	|	MessageStoreListener	]]
 * [[	MessageStoreSender	|	MessageStoreSender	]]
 * [[	MQSender	|	MQSender	]]
 * [[	ParallelSendersSender	|	ParallelSendersSender	]]
-* [[	PipeLineExit	|	PipeLineExit	]]
-* [[	pipes	|	pipes	]]
+
 * [[	PutInSessionPipe	|	PutInSessionPipe	]]
 * [[	PutParametersInSessionPipe	|	PutParametersInSessionPipe	]]
 * [[	PutSystemDateInSessionPipe	|	PutSystemDateInSessionPipe	]]
 * [[	ResultSetIteratingPipe	|	ResultSetIteratingPipe	]]
-* [[	SenderWrapperSender	|	SenderWrapperSender	]]
+
 * [[	SendJmsMessageExecute	|	SendJmsMessageExecute	]]
-* [[	StringTagger	|	StringTagger	]]
+
 * [[	Text2XmlPipe	|	Text2XmlPipe	]]
 * [[	UnzipPipe	|	UnzipPipe	]]
-* [[	WebServiceSender	|	WebServiceSender	]]
-* [[	WildCardFilter	|	WildCardFilter	]]
+
+
 * [[	XmlIf	|	XmlIf	]]
-* [[	XmlJmsBrowserSender	|	XmlJmsBrowserSender	]]
-* [[	XmlSwitch	|	XmlSwitch	]]
-* [[	XmlSwitchPipe	|	XmlSwitchPipe	]]
+
+* [[	XmlSwitch	|	XmlSwitch	]] / [[	XmlSwitchPipe	|	XmlSwitchPipe	]]
 * [[	XmlWellFormedCheckerPipe	|	XmlWellFormedCheckerPipe	]]
 * [[	XsltPipe	|	XsltPipe	]]
