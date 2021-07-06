@@ -28,11 +28,12 @@ The following example gets the result from a file uses Params to replace parts o
 		<forward name="success" path="EXIT"/>
 	</FixedResultPipe>
 
-The following example gets the result from a file uses Params to replace parts of the result, it also uses "replaceFixedParams":
+The following example gets the result from a file uses Params to replace parts of the result, it also uses "replaceFixedParams" and "lookupAtRuntime":
 
 	<FixedResultPipe name="ReturnFromFile"
 		filename="ReturnFromFile/result.txt"
 		replaceFixedParams="true"
+		lookupAtRuntime="true"
 		>
 		<Param name="name" sessionKey="exampleSessionKey"/>
 		<Param name="type" value="exampleType"/>
