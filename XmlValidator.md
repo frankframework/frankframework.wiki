@@ -1,6 +1,3 @@
-**XmlValidator**
-
-
 # Explanation
 The XmlValidator is a pipe that validates an input message against a XML-Schema.
 
