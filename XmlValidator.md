@@ -12,8 +12,7 @@ After the correct validator has been chosen there should be specified in which w
 * **schema** The path to the file in which the schema resides.
 * **schemaLocation** This should be a pair where the first part of the pair should be the namespace (_this can be found within the xml-schema as the xmlns_) followed by a space and then the location of the file where the schema resides in.
 
-**example:**
-`schemaLocation="http://nn.nl/XSD/LifeRetailCB/PolicyJuice/1/GetPolicyDetails/1 /GetPolicyDetails_1/xsd/GetPolicyDetails.xsd"`
+**example:**`schemaLocation="http://nn.nl/XSD/LifeRetailCB/PolicyJuice/1/GetPolicyDetails/1 /GetPolicyDetails_1/xsd/GetPolicyDetails.xsd"`
 
 
  
