@@ -1,11 +1,11 @@
 # Explanation
 The XmlValidator is a pipe that validates an input message against a XML-Schema.
 
-It's available in the form of **XmlInputValidator**, **XmlOutputValidator** and **XmlValidatorPipe**.
+It's available in the form of XmlInputValidator, XmlOutputValidator and XmlValidatorPipe.
 
-**XmlInputValidator** when put on the pipeline it will validate the input it recieves against the XML-schema, when used in a sender the inputvalidator will be validating the input it recieves which will become the output of the sender.
+XmlInputValidator when put on the pipeline it will validate the input it recieves against the XML-schema, when used in a sender the inputvalidator will be validating the input it recieves which will become the output of the sender.
 
-**XmlOutputValidator** when put on a sender it will validate the input recieved back from the sender which is output for the sender it resides in.
+XmlOutputValidator when put on a sender it will validate the input recieved back from the sender which is output for the sender it resides in.
 
 After the correct validator has been chosen there should be specified in which way the pipe can find the xml-schema:
 
