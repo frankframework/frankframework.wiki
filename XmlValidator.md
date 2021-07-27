@@ -26,7 +26,14 @@ After the correct validator has been chosen there should be specified in which w
 
 # Examples 
 
-
+	<pipe
+		name="validation"
+		className="nl.nn.adapterframework.pipes.XmlValidator"
+		schemaLocation="http://www.w3.org/2001/XMLSchema testing/xsd/testing.xsd"
+		root="test"
+		throwException="true">
+		<forward name="success" path="EXIT" />
+	</pipe>
 
  
 
