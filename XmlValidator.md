@@ -14,6 +14,15 @@ After the correct validator has been chosen there should be specified in which w
 
 **example:**`schemaLocation="http://nn.nl/XSD/LifeRetailCB/PolicyJuice/1/GetPolicyDetails/1 /GetPolicyDetails_1/xsd/GetPolicyDetails.xsd"`
 
+* **schemaSessionKey** This is a sessionkey which contains the location of a xml-schema to use
+
+# Important attributes
+
+* **root** With this attribute you specify what the root element is within the input, this can also be comma separated. If root element is not present the validation will fail.
+
+* **throwException** If there is not a forward with the name 'failure' specified in your pipe, this attribute should be used to be able to throw the exeption originating from a validation error. 
+
+
 
  
 
