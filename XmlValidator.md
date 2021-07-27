@@ -36,7 +36,16 @@ The following example uses the schemaLocation which consists of firstly a namesp
 		<forward name="success" path="EXIT" />
 	</pipe>
 
- 
+ The following example uses the attribute schema, which is a direct path to the xml-schema:
+
+	<pipe
+		name="validation"
+		className="nl.nn.adapterframework.pipes.XmlValidator"
+		schema="testing/xsd/testing.xsd"
+		root="test"
+		throwException="true">
+		<forward name="success" path="EXIT" />
+	</pipe>
 
 
 
