@@ -1,3 +1,8 @@
+#Explanation
+This pipe can be used to determine the path to the next pipe based on conditional expressions that return a boolean. There are different ways of determining the condition on which the next path will be determined such as:
+
+* **expressionValue** this needs to be used in combination with xpathExpression, so that when the value returned by the xpath will match the expressionValue's value the boolean will evaluate to true, which in turn will match the first forward specified.
+
 # example
 ```
 <pipe name="isParentRelationSet" 
