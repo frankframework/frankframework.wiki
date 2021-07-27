@@ -25,7 +25,7 @@ After the correct validator has been chosen there should be specified in which w
 * **validateFile** When this is set to true the input of the pipe will be assumed to be the name of the file that needs to be validated
 
 # Examples
-The following example uses the schemaLocation which consists of firstle a namesapce derived from the xml-schema followed by a space then the actual location of the xml-schema in the filesystem, also it uses the root attribute to specify then first element name that needs to be present in the input in order to be able to pass the validation, the use of the attribuut throwException makes it possible to use this pipe without specifying a failure forward: 
+The following example uses the schemaLocation which consists of firstly a namespace derived from the xml-schema followed by a space then the actual location of the xml-schema in the filesystem, also it uses the root attribute to specify then first element name that needs to be present in the input in order to be able to pass the validation, the use of the attribute throwException makes it possible to use this pipe without specifying a failure forward: 
 
 	<pipe
 		name="validation"
