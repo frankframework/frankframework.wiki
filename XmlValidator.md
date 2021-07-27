@@ -22,6 +22,8 @@ After the correct validator has been chosen there should be specified in which w
 
 * **throwException** If there is not a forward with the name 'failure' specified in your pipe, this attribute should be used to be able to throw the exeption originating from a validation error. 
 
+* **validateFile** When this is set to true the input of the pipe will be assumed to be the name of the file that needs to be validated
+
 
 
  
