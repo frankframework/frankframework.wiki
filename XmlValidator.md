@@ -24,6 +24,8 @@ After the correct validator has been chosen there should be specified in which w
 
 * **validateFile** When this is set to true the input of the pipe will be assumed to be the name of the file that needs to be validated
 
+# Examples 
+
 
 
  
