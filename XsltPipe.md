@@ -7,20 +7,20 @@ If specified, it will take the path to the stylesheet out of the specified sessi
 Here's an example using an xsl file:
 <pre>
 &lt;XsltPipe
-	name="TransformXml"
-	styleSheetName="TransformXml/xsl/TransformXml.xsl"
-	&gt;
-	&lt;Forward name="success" path="NextPipe"/&gt;
+    name="TransformXml"
+    styleSheetName="TransformXml/xsl/TransformXml.xsl"
+    &gt;
+    &lt;Forward name="success" path="NextPipe"/&gt;
 &lt;/XsltPipe&gt;
 </pre>
 
 Here's an example using an xpath:
 <pre>
 &lt;XsltPipe
-	name="SelectXml"
-	xpathExpression="testRoot/testElement"
-	&gt;
-	&lt;Forward name="success" path="NextPipe"/&gt;
+    name="SelectXml"
+    xpathExpression="testRoot/testElement"
+    &gt;
+    &lt;Forward name="success" path="NextPipe"/&gt;
 &lt;/XsltPipe&gt;
 </pre>
 
@@ -31,9 +31,9 @@ you can find all the possible values for attribute 'type' in the ibisdoc.: https
 Here's an example of the XsltPipe using Params:
 <pre>
 &lt;XsltPipe name="doXslt" styleSheetName="ex3_doXslt_params/xsl/doXslt.xsl"&gt;
-	&lt;Param name="par1" sessionKey="parameter1" type="domdoc"/&gt;
-	&lt;Param name="par2" sessionKey="parameter2" type="boolean"/&gt;
-	&lt;Forward name="success" path="EXIT"/&gt;
-	&lt;Forward name="failure" path="EXIT"/&gt;
+    &lt;Param name="par1" sessionKey="parameter1" type="domdoc"/&gt;
+    &lt;Param name="par2" sessionKey="parameter2" type="boolean"/&gt;
+    &lt;Forward name="success" path="EXIT"/&gt;
+    &lt;Forward name="failure" path="EXIT"/&gt;
 &lt;/XsltPipe&gt;
 </pre>
