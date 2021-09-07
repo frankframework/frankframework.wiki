@@ -1,5 +1,5 @@
 # Explanation
-The LocalFileSystemPipe is a pipe that lets you do a whole range of things with the local filesystem. There's quite a few different attributes that specify what this pipe will do:
+The LocalFileSystemPipe lets you do a whole range of things with the local filesystem. There's quite a few different attributes that specify what this pipe will do:
 
 * **action** is used to specify the action that will be excecuted. Possible values are: `list, info, read, readDelete, move, copy, delete, mkdir, rmdir, write, append, rename`. This attribute can be overwritten by parameter **action**.
 * **filename** is applicable if **action** is one of `info, read, readDelete, move, copy, delete, mkdir, rmdir, write, append, rename`. It can be used to specify the file to operate on. If not specified, parameter **filename** is used instead. If that's not specified either, the input is used.

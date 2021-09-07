@@ -1,5 +1,5 @@
 # Explanation
-The FixedResultPipe is a pipe that returns a fixed result, with a few extra options. It's function is to determine the value that is to be returned. There are several ways it determines the initial result:
+The FixedResultPipe returns a fixed result, with a few extra options. It's function is to determine the value that is to be returned. There are several ways it determines the initial result:
 
 * 'returnString' attribute can be used to simply return a string.
 * 'filename' attribute can be used to return the contents of the specified file. This can be combined with the 'lookupAtRuntime' attribute, which when set to true, ensures that the file contents will be retrieved when the pipe is run, instead of when the adapter starts up.
