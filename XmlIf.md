@@ -24,10 +24,11 @@ In the following example when input is
   <test>hallo</test>
 </tests>
 The path aap will be followed
-
+```
 # Example
 
 ```
+
 <pipe name="testpipe" 
 	className="nl.nn.adapterframework.pipes.XmlIf"
 	thenForwardName="aap"
@@ -37,5 +38,5 @@ The path aap will be followed
 	<forward name="then" path="EXIT" />
         <forward name="else" path="EXIT" />
 	<forward name="aap" path="EXIT" />
-			</pipe>
+</pipe>
 ```
