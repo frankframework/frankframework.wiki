@@ -17,7 +17,7 @@ if not specified, a non-empty result leads to the 'then'-forward, an empty resul
 </pipe>
 ```
 
-* **thenForwardName** When this matches it will go to the forward name that matches the value of this attribute
+* **thenForwardName** When the input matches the expressionValue, the flow will go to the forward name that matches the value of the thenForwardName attribute
 In the following example when input is 
 ```
 <tests>
