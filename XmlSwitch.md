@@ -46,7 +46,7 @@ The following example is a little more complex. It uses an xpath again, but this
 &lt;/XmlSwitchPipe&gt;
 </pre>
 
-In this example we use the same trick as before of not defining forwards, but using the attribute value as forward path instead, but now we take it one step further. Here we don't define any forwards. This means it will tryto find a forward with name that matches the result value of the specified xpath. If it can't find one, it will take the value of **notFoundForwardName** and try to find a pipe with a corresponding name. If the result of the xpath is empty, it will take the value of **emptyForwardName** and try to find a pipe with a corresponding name. Unlike other pipes, if all of this fails, it will not forward to the next pipe that is found in the pipeline, but it will throw an exception instead.
+In this example we use the same trick as before of not defining forwards, but using the attribute value as forward path instead, but now we take it one step further. Here we don't define any forwards. This means it will try to find a forward with name that matches the result value of the specified xpath. If it can't find one, it will take the value of **notFoundForwardName** and try to find a pipe with a corresponding name. If the result of the xpath is empty, it will take the value of **emptyForwardName** and try to find a pipe with a corresponding name. Unlike other pipes, if all of this fails, it will not forward to the next pipe that is found in the pipeline, but it will throw an exception instead.
 <pre>
 &lt;XmlSwitchPipe name="doSwitch"
     xpathExpression="items/item1"
