@@ -40,3 +40,5 @@ The path aap will be followed
 	<forward name="aap" path="EXIT" />
 </pipe>
 ```
+
+* **xsltVersion** This element defines the version of the xslt compiler, the default is 2. 
