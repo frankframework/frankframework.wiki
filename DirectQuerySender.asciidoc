@@ -1,13 +1,19 @@
 # direct
-`                        <pipe name="getExistingInputFiles"
-				className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe">
-				<sender className="nl.nn.adapterframework.jdbc.FixedQuerySender"
-					query="SELECT INPUTFILEID FROM INPUTFILES WHERE FILENAME=?{filename}"
+`                        <<pipe name="getIntervalRange">
+				<sender name="getIntervalRange"
 					queryType="select"
-					jmsRealm="jdbc"
-					useNamedParams="true">
-					<param name="filename" sessionKey="FileName" />
-				</sender>
-				<forward name="success" path="checkFileExists"/>
-			</pipe>
+					scalar="true"
+					className="nl.nn.adapterframework.jdbc.FixedQuerySender"
+					query="SELECT min(EAD) FROM 
+								(
+						 			SELECT MIN(AANMAAKDATUM) + ?{maxDaysToArchive} as EAD FROM RECORDSETS WHERE TYPE = ?{Type}
+						 			UNION 
+						 			SELECT SYSDATE-?{Retention} AS EAD FROM DUAL
+					 			) order by EAD"
+					useNamedParams="true"/>
+				<param name="maxDaysToArchive" sessionKey="maxDaysToArchive"/>
+				<param name="Retention" sessionKey="retention"/>
+				<param name="Type" sessionKey="type"/>
+				<forward name="success" path="EXIT"/>
+			</pipe>		
 `
