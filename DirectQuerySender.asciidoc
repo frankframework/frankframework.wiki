@@ -1,4 +1,4 @@
-# direct
+++
 `                        <<pipe name="getIntervalRange">
 				<sender name="getIntervalRange"
 					queryType="select"
