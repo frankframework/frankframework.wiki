@@ -1,5 +1,5 @@
-++
-`                        <<pipe name="getIntervalRange">
+
+                       <pipe name="getIntervalRange">
 				<sender name="getIntervalRange"
 					queryType="select"
 					scalar="true"
