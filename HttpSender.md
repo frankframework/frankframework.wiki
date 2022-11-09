@@ -8,7 +8,7 @@ The following is a simple example configuration for using the HttpSender:
 		<forward name="success" path="EXIT" />
 	</pipe>
 
-The following is the implementation for wso2 using a bearertoken and resolving the credentials from a vault (for picking up the token):
+The following is the implementation for wso2 using a bearertoken and resolving the credentials from a vault (for picking up the token) if you want to use a username passwrod to pick up the token delete clientAlias and use clientSecret(pw) and clientId(username):
 
          <SenderPipe name="CallPostOnboarding" active="${CallPostOnboarding.live}"
 				storeResultInSessionKey="postOnboardingResults">
