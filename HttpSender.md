@@ -10,10 +10,11 @@ The following is a simple example configuration for using the HttpSender:
 
 The following is the implementation for wso2 using a bearertoken and resolving the credentials from a vault (for picking up the token) if you want to use a username passwrod to pick up the token delete clientAlias and use clientSecret(pw) and clientId(username):
 
-         <SenderPipe name="CallPostOnboarding" active="${CallPostOnboarding.live}"
+        <SenderPipe name="CallPostOnboarding"
 				storeResultInSessionKey="postOnboardingResults">
 				<HttpSender
 					allowSelfSignedCertificates="true"
+					authenticatedTokenRequest="true"
 					tokenExpiry="10000"
 					tokenEndpoint="${VarWSO2BaseUrl}/token?grant_type=client_credentials"
 					clientAlias="wso2_client"
