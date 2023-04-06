@@ -23,7 +23,7 @@ We use dependabot in our github environment and snyk in our local CI to detect p
 3. Based on the analysis we determine the FF severity and the plan of attack
    - critical  --> needs immediate fix and creation of a framework version for **(n-1 / n / n+1)**
    - high      --> needs an immediate fix implemented on for the next bugfix/security release **(n-1 / n / n+1)**
-   - medium    --> fixed as soon as possible (dependent on impact on framework) fix implemented for the next release **(n / n+1)**  
+   - medium    --> fixed as soon as possible fix implemented for the next release **(n / n+1)** (depends on impact on framework)  
    - low       --> fixed on **(n+1)**
 
  
