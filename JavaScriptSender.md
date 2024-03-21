@@ -9,18 +9,17 @@ The following is a simple example configuration for using the JavascriptSender:
 
 **Configuration:**
 ```xml
-<pipe name="Javascript"
-	className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe">
-		<sender className="nl.nn.adapterframework.senders.JavascriptSender"
-			jsFileName="JavaScript/JavascriptTest.js"
-			jsFunctionName="f1"
-			engineName="Rhino">
-			<param name="x" type="integer" sessionKey="originalMessage"/>
-			<param name="y" type="integer" value="2"/>
-		</sender>
-	<forward name="success" path="EXIT" />
-	<forward name="exception" path="EXIT" />
-</pipe>
+<Pipe name="Javascript">
+	<Sender className="nl.nn.adapterframework.senders.JavascriptSender"
+		jsFileName="JavaScript/JavascriptTest.js"
+		jsFunctionName="f1"
+		engineName="Rhino">
+		<Param name="x" type="INTEGER" sessionKey="originalMessage"/>
+		<Param name="y" type="INTEGER" value="2"/>
+	</Sender>
+	<Forward name="success" path="EXIT" />
+	<Forward name="exception" path="EXIT" />
+</Pipe>
 ```
 With
 **JavascriptTest.js:**
@@ -36,20 +35,19 @@ When using the V8 engine it is also possible to call other senders given in the 
 
 **Configuration:**
 ```xml
-<pipe name="JavascriptWithCallback"
-	className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe">
-		<sender className="nl.nn.adapterframework.senders.JavascriptSender"
-			jsFileName="JavascriptTest.js"
-			jsFunctionName="f2"
-			engineName="J2V8">
-			<param name="x" type="integer" sessionKey="originalMessage"/>
-			<param name="y" type="integer" value="2"/>
+<Pipe name="JavascriptWithCallback">
+	<Sender className="nl.nn.adapterframework.senders.JavascriptSender"
+		jsFileName="JavaScript/JavascriptTest.js"
+		jsFunctionName="f2"
+		engineName="J2V8">
+		<Param name="x" type="INTEGER" sessionKey="originalMessage"/>
+		<Param name="y" type="INTEGER" value="2"/>
 
-			<sender name="echoFunction" className="nl.nn.adapterframework.senders.EchoSender"/>
-		</sender>
-	<forward name="success" path="EXIT" />
-	<forward name="exception" path="EXIT" />
-</pipe>
+		<Sender name="echoFunction" className="nl.nn.adapterframework.senders.EchoSender"/>
+	</Sender>
+	<Forward name="success" path="EXIT" />
+	<Forward name="exception" path="EXIT" />
+ </Pipe>
  ```
 
 With
