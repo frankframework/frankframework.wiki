@@ -9,15 +9,15 @@ The JsonPipe is used to convert json to xml and the other way around. Here are t
 The following converts json to xml. Because the standard value of **direction** is json2xml, we don't have to specify it:
 <pre>
 &lt;JsonPipe name="JsonToXml"&gt;
-    &lt;forward name="success" path="EXIT"/&gt;
+    &lt;Forward name="success" path="EXIT"/&gt;
 &lt;/JsonPipe&gt;
 </pre>
 
 The following example converts xml to json:
 <pre>
 &lt;JsonPipe name="XmlToJson"
-    direction="xml2json"&gt;
-    &lt;forward name="success" path="EXIT"/&gt;
+    direction="XML2JSON"&gt;
+    &lt;Forward name="success" path="EXIT"/&gt;
 &lt;/JsonPipe&gt;
 </pre>
 
@@ -25,6 +25,6 @@ The following converts json to xml and does not a root element to the result:
 <pre>
 &lt;JsonPipe name="JsonToXml"
     addXmlRootElement="false"&gt;
-    &lt;forward name="success" path="EXIT"/&gt;
+    &lt;Forward name="success" path="EXIT"/&gt;
 &lt;/JsonPipe&gt;
 </pre>
