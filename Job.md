@@ -8,7 +8,7 @@
               cronExpression="0 15 10 15 * ?"
               receiverName="My_Receiver"
               function="sendMessage">
-              <locker objectId="myLocker" jmsRealm="jdbc"/>
+              <Locker objectId="myLocker" datasourceName="jdbc"/>
          </Job>
  </Scheduler>
 ```
