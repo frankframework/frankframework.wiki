@@ -1,4 +1,4 @@
-Unwrap a message
+Unwrap a SOAP message
 
 <pre>			
 &lt;EsbSoapInputWrapper
