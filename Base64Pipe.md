@@ -1,5 +1,6 @@
 Direction can be ENCODE or DECODE.
-
-`<Base64Pipe name="DecodeBase64" direction="DECODE" >
-				<Forward name="success" path="NextPipe" />
-			</Base64Pipe>`
+<pre>
+&lt;Base64Pipe name=&quot;DecodeBase64&quot; direction=&quot;DECODE&quot; &gt;
+	&lt;Forward name=&quot;success&quot; path=&quot;NextPipe&quot; /&gt;
+&lt;/Base64Pipe&gt;
+</pre>
