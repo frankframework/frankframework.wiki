@@ -1,5 +1,7 @@
 Access a samba share
 
+
+<pre>	
 <Samba2Pipe name="Samba2Pipe"
 	action="write"
 	authType="NTLM"
@@ -8,5 +10,7 @@ Access a samba share
 	domain="localhost"
 	share="in" >
 	<forward name="success" path="EXIT"/>
-</Samba2Pipe>
+</Samba2Pipe>'
+
+</pre>	
 
