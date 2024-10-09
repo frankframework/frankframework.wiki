@@ -17,6 +17,8 @@ For an Adapter wrap
 </pre>
 
 For a sender, unwrap
-<EsbSoapOutputWrapper
-	direction="UNWRAP"
-	removeOutputNamespaces="true"/>
+<pre>					
+&lt;EsbSoapOutputWrapper
+	direction=&quot;UNWRAP&quot;
+	removeOutputNamespaces=&quot;true&quot;/&gt;
+</pre>
