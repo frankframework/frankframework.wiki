@@ -12,7 +12,7 @@ for a sender, wrap
 <pre>					
 &lt;EsbSoapInputWrapper
 		cmhVersion=&quot;1&quot;
-		addOutputNamespace=&quot;true&q
+		addOutputNamespace=&quot;true&
 uot;&gt;
 	&lt;Param name=&quot;destination&quot; value=&quot;${FindBusinessPartner_3.queue}&quot;/&gt;
 	&lt;Param name=&quot;conversationId&quot; sessionKey=&quot;conversationId&quot;/&gt;
