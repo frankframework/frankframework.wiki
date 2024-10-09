@@ -1,3 +1,4 @@
+<pre>	
 &lt;PasswordGeneratorPipe
 	name=&quot;GenerateRandomNumber&quot;
 	storeResultInSessionKey=&quot;RandomNumber&quot;
@@ -7,3 +8,4 @@
 	numOfUCharacters=&quot;0&quot;&gt;
 	&lt;Forward name=&quot;success&quot; path=&quot;NextPipe&quot;/&gt;
 &lt;/PasswordGeneratorPipe&gt;
+</pre>
