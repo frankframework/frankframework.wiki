@@ -1,4 +1,4 @@
-
+Iterates over each row returned by the query
 
     <pipe name="Select log records" className="nl.nn.adapterframework.jdbc.ResultSetIteratingPipe"
 					jmsRealm="jdbc"
