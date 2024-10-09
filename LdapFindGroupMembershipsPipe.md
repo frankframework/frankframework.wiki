@@ -20,3 +20,11 @@ Sample result:
    .....
         </ldap>
 ```
+Pipe example
+<pre>	
+&lt;LdapFindGroupMembershipsPipe
+	name=&quot;LdapFindGroupMembershipsPipe&quot;
+	useSsl=&quot;true&quot;&gt;
+	&lt;forward name=&quot;success&quot; path=&quot;EXIT&quot; /&gt;
+&lt;/LdapFindGroupMembershipsPipe&gt;
+</pre>
