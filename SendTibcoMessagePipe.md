@@ -1,4 +1,4 @@
-Better have a good reason to sue this and not EsbJmsSender
+Better have a good reason to use this and not EsbJmsSender
 <pre>	
 &lt;pipe name=&quot;sendTibcoMessage&quot;
 	className=&quot;nl.nn.adapterframework.extensions.tibco.SendTibcoMessage&quot;	&gt;
