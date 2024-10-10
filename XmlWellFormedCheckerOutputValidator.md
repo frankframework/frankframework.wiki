@@ -1,3 +1,4 @@
+simple
 <XmlWellFormedCheckerOutputValidator
 	name="CheckInputIsXml">
 	<forward name="success" path="InputIsXml"/>
