@@ -1,3 +1,4 @@
+<pre>					
 &lt;WsdlXmlValidatorPipe name=&quot;WsdlXmlValidatorPipe&quot;
 	allowPlainXml=&quot;true&quot;
 	wsdl=&quot;path/to/wsdl.wsdl&quot;
@@ -9,3 +10,4 @@
 	&lt;Forward name=&quot;outputFailure&quot; path=&quot;InvalidBackendSystemResponse&quot;/&gt;
 	&lt;Forward name=&quot;success&quot; path=&quot;NextPipe&quot; /&gt;
 &lt;/WsdlXmlValidatorPipe&gt;
+</pre>
