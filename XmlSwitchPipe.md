@@ -21,6 +21,20 @@ When you need to use an sessionkey as input and you need a default value so the 
 	<param name="switchInsuranceInput" sessionKey="originalMessage" defaultValue="&lt;dummy/&gt;" type="domdoc"/>
  </pipe>
 
-
+Example with a param as input
+<pre>			
+&lt;XmlSwitchPipe name=&quot;SetAdapterExitCode&quot; preserveInput=&quot;true&quot; xpathExpression=&quot;$ResultCode&quot; notFoundForwardName=&quot;NoCodeFound&quot;&gt;
+	&lt;Param name=&quot;ResultCode&quot; sessionKey=&quot;ResultCode&quot; /&gt;
+	&lt;Forward name=&quot;304&quot; path=&quot;ServerError&quot; /&gt;
+	&lt;Forward name=&quot;400&quot; path=&quot;BadRequest&quot; /&gt;
+	&lt;Forward name=&quot;401&quot; path=&quot;ServerError&quot; /&gt;
+	&lt;Forward name=&quot;404&quot; path=&quot;NotFound&quot; /&gt;
+	&lt;Forward name=&quot;412&quot; path=&quot;ServerError&quot; /&gt;
+	&lt;Forward name=&quot;500&quot; path=&quot;ServerError&quot; /&gt;
+	&lt;Forward name=&quot;504&quot; path=&quot;TimeOut&quot; /&gt;
+	&lt;Forward name=&quot;200&quot; path=&quot;EXIT&quot; /&gt;
+	&lt;Forward name=&quot;NoCodeFound&quot; path=&quot;EXIT&quot; /&gt;
+&lt;/XmlSwitchPipe&gt;
+</pre>
 
 
