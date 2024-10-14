@@ -16,7 +16,9 @@
 						recordHandlerRef="85_transformer"
 						resultHandlerRef="85_writer"/>
 				</manager>
-				<recordHandler
+				
+
+<recordHandler
 					name="81_transformer"
 					className="org.frankframework.batch.RecordTransformer"
 					inputSeparator="|"
@@ -56,3 +58,5 @@
 					onCloseBlock="ZZ"/>
 				<forward name="success" path="READY"/>
 			</pipe>
+
+see attached files for input/output
