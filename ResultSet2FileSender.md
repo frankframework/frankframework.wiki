@@ -1,4 +1,5 @@
-Writes the result rows to a file:		
+Writes the result rows to a file:	
+	
                         <SenderPipe
 				name="selectRecordIds">
 				<ResultSet2FileSender
