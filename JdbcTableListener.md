@@ -13,6 +13,7 @@ example
 		</Receiver>
 
 example with selectCondition:
+
 		<receiver
 				transactionAttribute="Required"
 				pollInterval="1"
