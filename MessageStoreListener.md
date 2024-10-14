@@ -22,3 +22,11 @@ Example configuration:
                         slotId="${instance.name}/ServiceName"
                 />
 ```
+listener with selectcondition
+
+		<Receiver correlationIDXPath="concat(//*:ConversationId,'-shadow')" maxRetries="0">
+			<MessageStoreListener slotId="${ApplicationId.name}/messagestorename" 
+                         statusValueInProcess="I" 
+                         selectCondition="MESSAGEDATE &lt; ADDDATE(NOW(), INTERVAL -10 MINUTE)"/>
+		</Receiver>
+
