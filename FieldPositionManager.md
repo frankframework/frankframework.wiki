@@ -1,3 +1,5 @@
+for input/output see attached files
+
 <pipe
 				name="bcb.txt"
 				className="org.frankframework.batch.StreamTransformerPipe">
