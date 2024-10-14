@@ -1,4 +1,27 @@
 # Examples
+listener:
+		<receiver name="ExchangeMail" active="${exchangemail.active}">
+			<ExchangeMailListener
+				url="${exchangemail.url}"
+				mailAddress="${exchangemail.mailAddress}"
+				authAlias="${exchangemail.authAlias}"
+				username="${exchangemail.username}"
+				password="${exchangemail.password}"
+				clientId="${exchangemail.client_id}"
+				clientSecret="${exchangemail.client_secret}"
+				tenantId="${exchangemail.tenant_id}"
+				truststore="${exchangemail.truststore}"
+				baseFolder="${exchangemail.baseFolder}"
+				inputFolder="${exchangemail.inputFolder}"
+				inProcessFolder="${exchangemail.inProcessFolder}"
+				processedFolder="${exchangemail.processedFolder}"
+				errorFolder="${exchangemail.errorFolder}"
+				logFolder="${exchangemail.logFolder}"
+				createFolders="true"
+				disableMessageBrowsers="${exchangemail.disableMessageBrowsers}"
+				messageType="contents"
+			/>
+		</receiver>
 
 example:
 ```
