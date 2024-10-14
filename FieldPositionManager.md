@@ -1,4 +1,4 @@
-for input/output see attached files
+for input/output see attached files:
 
 <pipe
 				name="bcb.txt"
