@@ -1,4 +1,5 @@
-Reloads a config
+Reloads a config:
+
 			<SenderPipe
 				name="SenderPipe"
 				>
