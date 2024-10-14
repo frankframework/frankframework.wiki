@@ -16,3 +16,6 @@
 					<Forward name="success" path="READY" />
 			</SenderPipe>
 ```
+You can use a custom log, but you have to add the log to log4j4ibis.xml file
+
+
