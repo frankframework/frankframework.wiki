@@ -1,5 +1,6 @@
 # Examples
 listener:
+
 		<receiver name="ExchangeMail" active="${exchangemail.active}">
 			<ExchangeMailListener
 				url="${exchangemail.url}"
