@@ -1,4 +1,5 @@
 example
+
 		<receiver name="ImapMail" active="${imapmail.active}">
 			<listener
 				className="org.frankframework.receivers.ImapListener"
