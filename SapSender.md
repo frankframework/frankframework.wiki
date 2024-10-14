@@ -1,3 +1,4 @@
+SapSender:
 
 			<SapSender name="sapSender">
 				<sender functionName="RFC_GET_SYSTEM_INFO" sapSystemName="default" />
