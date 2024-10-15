@@ -27,7 +27,7 @@ VALUES ('jobname', 'Example1a' ,'AdapterName' , 'ReceiverName', '0 0 0/1 ? * * *
 </pre>
 
 
-job example:
+job example(this job schedules the time for reading the inserted jobs from the IBISSCHEDULES table:
 
 	<Scheduler>
 		<LoadDatabaseSchedulesJob name="test"
