@@ -5,7 +5,7 @@ stop an adapter:
 						action="STOPADAPTER"
 						configurationName="Example1b"
 						adapterName ="Adapter1b"
-						cronjob="0 0/1 0 ? * * *">
+						cronExpression="0 0/1 0 ? * * *">
 		</ActionJob>
 	</Scheduler>
 
@@ -17,6 +17,6 @@ start a receiver:
 						action="STARTRECEIVER"
 						configurationName="Example1b"
 						receiverName="Adapter1b"
-						cronjob="0 0/1 0 ? * * *">
+						cronExpression="0 0/1 0 ? * * *">
 		</ActionJob>
 	</Scheduler>
