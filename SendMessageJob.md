@@ -1,5 +1,6 @@
 This job sends a dummy message to an adapter according to the cron schedule.
 The locker object ensures the adapter is only executed once across multiple systems by using a database object.
+The message property will be the input for the adapter.
 
 		<SendMessageJob name="Trigger_NotifyActivityExtractUpdate_1"
 						cronExpression="${NotifyActivityExtractUpdate_1.starter.cron}"
@@ -12,5 +13,8 @@ The locker object ensures the adapter is only executed once across multiple syst
 You an also use an interval(milliseconds) instead of a cronjob. A value of "0" for interval will execute the job once after startup.
 
 	<SendMessageJob name="StartVersionlogger"
-        interval = "${versionlogger.interval}" javaListener="VersionloggerListener" description="Triggers the VersionloggerListener interval based" message="&lt;dummy/&gt;">
+            interval = "${versionlogger.interval}" 
+            javaListener="VersionloggerListener" 
+            description="Triggers the VersionloggerListener interval based" 
+            message="&lt;dummy/&gt;">
 	</SendMessageJob>
