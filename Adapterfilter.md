@@ -1,4 +1,5 @@
-	
+	example:
+
 
 <monitor name="Sender timeout" destinations="MONITOR_LOG">
 		<trigger className="org.frankframework.monitoring.Alarm" eventCode="Sender Timeout" severity="CRITICAL" threshold="10" period="3600">
