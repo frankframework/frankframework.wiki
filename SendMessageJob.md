@@ -1,0 +1,10 @@
+This job sends a dummy message to an adapter according to the cron schedule.
+The locker object ensures the adapter is only executed once across multiple systems by using a database object.
+
+		<SendMessageJob name="Trigger_NotifyActivityExtractUpdate_1"
+						cronExpression="${NotifyActivityExtractUpdate_1.starter.cron}"
+						javaListener="NotifyActivityExtractUpdate_1"
+						description="Trigger NotifyActivityExtractUpdate_1 hourly"
+						message="&lt;dummy/&gt;">
+						<locker objectId="Trigger_NotifyActivityExtractUpdate_1"/>
+		</SendMessageJob>
