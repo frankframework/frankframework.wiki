@@ -1,3 +1,5 @@
+
+
 <monitoring>
 	<monitor name="Message in Error" type="FUNCTIONAL" destinations="MONITOR_LOG">
 		<trigger className="org.frankframework.monitoring.Alarm" severity="WARNING">
