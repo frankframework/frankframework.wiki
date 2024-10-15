@@ -1,6 +1,8 @@
+<pre>	
 
-<monitoring active="${monitoring.enabled}">
-	<destination name="MONITOR_LOG" className="org.frankframework.monitoring.SenderMonitorAdapter">
-		<sender className="org.frankframework.senders.LogSender" logCategory="monitoring"/>
-	</destination>
-</monitoring>
+&lt;monitoring active=&quot;${monitoring.enabled}&quot;&gt;
+	&lt;destination name=&quot;MONITOR_LOG&quot; className=&quot;org.frankframework.monitoring.SenderMonitorAdapter&quot;&gt;
+		&lt;sender className=&quot;org.frankframework.senders.LogSender&quot; logCategory=&quot;monitoring&quot;/&gt;
+	&lt;/destination&gt;
+&lt;/monitoring&gt;
+</pre>
