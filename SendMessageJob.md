@@ -1,6 +1,6 @@
-This job sends a dummy message to an adapter according to the cron schedule.
+This particular job sends a dummy message to an adapter according to the cron schedule. 
 The locker object ensures the adapter is only executed once across multiple systems by using a database object.
-The message property will be the input for the adapter.
+The message property will be the input for the adapter. If you want to send an xml message, you need to escape it.
 
 		<SendMessageJob name="Trigger_NotifyActivityExtractUpdate_1"
 						cronExpression="${NotifyActivityExtractUpdate_1.starter.cron}"
