@@ -1,11 +1,14 @@
 You can use params on many pipes, for instance to import data into an xslt sheet:
 
-<XsltPipe name="doXslt" styleSheetName="ex3_doXslt_params/xsl/doXslt.xsl">
-    <Param name="par1" sessionKey="parameter1" type="domdoc"/>
-    <Param name="par2" sessionKey="parameter2" type="boolean"/>
-    <Forward name="success" path="EXIT"/>
-    <Forward name="failure" path="EXIT"/>
-</XsltPipe>
+
+`<XsltPipe name="doXslt" `
+    `styleSheetName="ex3_doXslt_params/xsl/doXslt.xsl">`
+    `<Param name="par1" sessionKey="parameter1" type="domdoc"/>`
+    `<Param name="par2" sessionKey="parameter2" type="boolean"/>`
+    `<Forward name="success" path="EXIT"/>`
+    `<Forward name="failure" path="EXIT"/>`
+`</XsltPipe>`
+
 
 or pass information to sub adapters:
 
