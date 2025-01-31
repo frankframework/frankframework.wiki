@@ -1,9 +1,39 @@
 
+**pipe**
+```
+<DataSonnetPipe name="my-datasonnetpipe" styleSheetName="ds/datasonnetmapping.ds">
+</DatSonnetPipe>
+```
 
-`<DataSonnetPipe name="my-datasonnetpipe" styleSheetName="ds/datasonnetmapping.ds">`
-`</DatSonnetPipe>`
+**pipe input**
+```
+[
+  {
+    "name" : "Joe",
+    "gender" : "Male",
+    "age" : 46,
+    "insurance": true
+  },
+  {
+    "name" : "Bob",
+    "gender" : "Male",
+    "age" : 40,
+    "insurance": false
+  },
+  {
+    "name" : "Jane",
+    "gender" : "Female",
+    "age" : 33
+  },
+  {
+    "name" : "Mary",
+    "gender" : "Female",
+    "age" : 40
+  }
+]
+```
 
-datasonnetmapping.ds
+**datasonnetmapping.ds**
 ```
 {
   "insured" : [
@@ -23,6 +53,32 @@ datasonnetmapping.ds
     for person in payload
     if !std.objectHas(person, "insurance") ||
        person.insurance == false
+  ]
+}
+```
+
+**pipeoutput**
+```
+{
+  "insured": [
+    {
+      "gender": "Male",
+      "name": "Joe"
+    }
+  ],
+  "uninsured": [
+    {
+      "gender": "Male",
+      "name": "Bob"
+    },
+    {
+      "gender": "Female",
+      "name": "Jane"
+    },
+    {
+      "gender": "Female",
+      "name": "Mary"
+    }
   ]
 }
 ```
