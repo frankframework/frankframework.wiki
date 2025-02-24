@@ -1,4 +1,4 @@
-
+```
 <sender getInputFromSessionKey="originalMessage" storeResultInSessionKey="test">
 	<SenderSeries>
 		<DelaySender
@@ -14,3 +14,4 @@
 			javaListener="CompareStringPipe"/>
 	</SenderSeries>
 </sender>
+```
