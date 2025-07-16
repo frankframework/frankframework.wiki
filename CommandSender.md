@@ -1,13 +1,12 @@
 a simple example
 <pre>			
-&lt;pipe
-	name=&quot;Call Sender&quot;
-	className=&quot;org.frankframework.pipes.SenderPipe&quot;
-	&gt;
-	&lt;sender
-		className=&quot;org.frankframework.senders.CommandSender&quot;
-		command=&quot;echo hello&quot;
-	/&gt;
-	&lt;forward name=&quot;success&quot; path=&quot;READY&quot;/&gt;
-&lt;/pipe&gt;
+&lt;Pipe 
+    name="Call Sender" 
+    className="org.frankframework.pipes.SenderPipe"
+&gt;
+    &lt;Sender 
+        className="org.frankframework.senders.CommandSender" 
+        command="whoami"
+    /&gt;
+&lt;/Pipe&gt;
 </pre>
