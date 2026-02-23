@@ -16,24 +16,24 @@ The LocalFileSystemPipe lets you do a whole range of things with the local files
 
 # Examples
 The following example reads the contents of a file using **action** `read`.
-<pre>
-&lt;LocalFileSystemPipe name="readFile"
+``` xml
+<LocalFileSystemPipe name="readFile"
     action="read"
-    filename="testReadFile.txt"&gt;
-    &lt;Forward name="success" path="EXIT"/&gt;
-    &lt;Forward name="failure" path="EXIT"/&gt;
-&lt;/LocalFileSystemPipe&gt;
-</pre>
+    filename="testReadFile.txt">
+    <Forward name="success" path="EXIT"/>
+    <Forward name="failure" path="EXIT"/>
+</LocalFileSystemPipe>
+```
 
 The following example lists the contents of a folder using **action** `list`.
-<pre>
-&lt;LocalFileSystemPipe name="listFolder"
+``` xml
+<LocalFileSystemPipe name="listFolder"
     action="list"
-    inputFolder="testListFolder"&gt;
-    &lt;Forward name="success" path="EXIT"/&gt;
-    &lt;Forward name="failure" path="EXIT"/&gt;
-&lt;/LocalFileSystemPipe&gt;
-</pre>
+    inputFolder="testListFolder">
+    <Forward name="success" path="EXIT"/>
+    <Forward name="failure" path="EXIT"/>
+</LocalFileSystemPipe>
+```
 
 The following example retrieves info about a file specified by the input. It overwrites the **action** attribute with an **action** parameter with value `info`.
 <pre>
