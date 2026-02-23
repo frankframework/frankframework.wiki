@@ -241,22 +241,21 @@ The following example will rename a folder using **action** `rename`. It is poss
 </pre>
 
 The following example will create a .tmp file in earlier version of the framework we used the filepipe with the action create to do this.
-<pre>
-&lt;pipe className=&quot;nl.nn.adapterframework.pipes.XsltPipe&quot;
-	getInputFromFixedValue=&quot;&amp;lt;dummy/&amp;gt;&quot;
-	name=&quot;deliverNoContent&quot; 
-	xpathExpression=&quot;&apos;&apos;&quot; &gt;
-	&lt;forward name=&quot;success&quot; path=&quot;CreateTempFile&quot; /&gt;
-&lt;/pipe&gt;
+``` xml
+<XsltPipe name="deliverNoContent"
+	 getInputFromFixedValue="&lt;dummy/&gt;" 
+	 xpathExpression="''" >
+	<forward name="success" path="CreateTempFile" />
+</XsltPipe>
 
-&lt;pipe className=&quot;nl.nn.adapterframework.pipes.LocalFileSystemPipe&quot; name=&quot;CreateTempFile&quot;
-	action=&quot;write&quot;&gt;
-	&lt;param name=&quot;filename&quot; pattern=&quot;{uuid}.tmp&quot;/&gt;
-	&lt;forward name=&quot;success&quot; path=&quot;resolveTempFileName&quot;/&gt;
-&lt;/pipe&gt;
+<LocalFileSystemPipe name="CreateTempFile"
+	 action="write">
+	<param name="filename" pattern="{uuid}.tmp"/>
+	<forward name="success" path="resolveTempFileName"/>
+</LocalFileSystemPipe>
 					
-&lt;pipe className=&quot;nl.nn.adapterframework.pipes.PutInSession&quot; name=&quot;resolveTempFileName&quot;&gt;
-	&lt;param name=&quot;tempFileName&quot; xpathExpression=&quot;/file/@name&quot;/&gt;
-	&lt;forward name=&quot;success&quot; path=&quot;SelectMaxRecords&quot;/&gt;
-&lt;/pipe&gt;
-</pre>
+<PutInSession name="resolveTempFileName">
+	<param name="tempFileName" xpathExpression="/file/@name"/>
+	<forward name="success" path="SelectMaxRecords"/>
+</PutInSession>
+```
