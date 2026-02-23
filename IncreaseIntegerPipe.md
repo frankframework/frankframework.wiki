@@ -2,7 +2,7 @@ The following is a simple example configuration for using the IncreaseIntegerPip
 
 ``` xml
 <IncreaseIntegerPipe name="IncrementIndex"
-	sessionKey="index">
+	             sessionKey="index">
 	<Forward name="success" path="CompareValues"/>
 </IncreaseIntegerPipe>
 ```
