@@ -17,6 +17,7 @@ Example configuration:
 	 outputType="stream">
 	<forward name="success" path="Transform CRL" />
 </FilePipe>
+
 <CrlPipe name="Transform CRL"
 	 issuerSessionKey="issuer">
 	<forward name="success" path="EXIT" />
