@@ -8,7 +8,7 @@ Pipes
 * [[EchoPipe|EchoPipe]]
 * [[EsbSoapWrapperPipe|EsbSoapWrapperPipe]] specific for Nationale Nederlanden SOAP/EMS
 * [[ExceptionPipe|ExceptionPipe]]
-* [[FilenameSwitchPipe|FilenameSwitchPipe]]
+* ~~[[FilenameSwitchPipe|FilenameSwitchPipe]]~~
 * ~~[[FilePipe|FilePipe]]~~  use [[LocalFileSystemPipe|LocalFileSystemPipe]] instead
 * [[FixedResultPipe|FixedResultPipe]]
 * [[FixedResultSender|FixedResultSender]]
