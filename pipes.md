@@ -4,7 +4,6 @@ Pipes
 * [[ChecksumPipe|ChecksumPipe]]
 * [[CompareIntegerPipe|CompareIntegerPipe]]
 * [[CompareStringPipe|CompareStringPipe]]
-* [[CreateRestViewPipe|CreateRestViewPipe]]
 * [[CrlPipe|CrlPipe]]
 * [[EchoPipe|EchoPipe]]
 * [[EsbSoapWrapperPipe|EsbSoapWrapperPipe]] specific for Nationale Nederlanden SOAP/EMS
