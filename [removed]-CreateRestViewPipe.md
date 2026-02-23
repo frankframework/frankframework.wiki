@@ -1,3 +1,7 @@
+removed 
+only available in FF 7 release 
+
+
 # Examples
 expected format after performing the XSLT transformation:
 ```
