@@ -25,7 +25,7 @@ You can also compare values by using parameters. This allows you to use a defaul
 Use an integerPipe to increase the  value Operand1
 ``` xml
 <IncreaseIntegerPipe name="IncreaseInteger"
-	sessionKey="retryCount">
+	             sessionKey="retryCount">
 	<Forward name="success" path="delayPipe"/>
 </IncreaseIntegerPipe>
 ```
