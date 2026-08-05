@@ -1,3 +1,4 @@
+``` xml 
 <Configuration>
     <Include ref="Configuration_FromInforToCustomer.xml" />
     <Include ref="Configuration_FromNavisionToCustomer.xml" />
@@ -16,3 +17,4 @@
     <Include ref="Configuration_ReflexInvoic033ToCustomerFlow.xml" />
     <Include ref="Configuration_CheckCrossReferenceNoAndModifyGtin.xml" />
 </Configuration>
+```
