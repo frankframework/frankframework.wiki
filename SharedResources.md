@@ -1,4 +1,7 @@
+
+define your shared resources 
  ``` xml
+
 <SharedResources>
         <HttpSession
             name="zaken-api-connector"
@@ -41,4 +44,15 @@
             truststoreAuthAlias="${zaakbrug.zgw.besluiten-api.truststore.authAlias}"
             truststoreType="${zaakbrug.zgw.catalogi-api.truststore.type}" />
     </SharedResources>
+```
+
+
+use  the shared resource
+
+``` xml
+<HttpSender name="PostZgwZaakInformatieObjectHttpSender"
+                    methodType="POST"
+                    headersParams="Authorization,Accept-Crs,Content-Crs,Accept"
+                    sharedResourceRef="zaken-api-connector"
+>
 ```
