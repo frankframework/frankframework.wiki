@@ -2,9 +2,9 @@ The following is a simple example configuration for using the PutInSessionPipe:
 
 ``` xml
 <PutInSessionPipe name="SetStartIndex"
-	          sessionKey="index" 
+	          sessionKey="index"
 	          getInputFromFixedValue="0">
-	<forward name="success" path="GetHeapSize" />
+	<Forward name="success" path="GetHeapSize" />
 </PutInSessionPipe>
 ```
 
@@ -13,7 +13,7 @@ Omiting the result will lead to the pipeline input being put in a session key
 ``` xml
 <PutInSessionPipe name="put pipeline input in session"
 		  sessionKey="intermediateResult">
-	<forward name="success" path="GetHeapSize" />
+	<Forward name="success" path="GetHeapSize" />
 </PutInSessionPipe>
 ```
 

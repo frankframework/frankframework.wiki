@@ -2,6 +2,6 @@ The following is a simple example configuration for using the XmlWellFormedCheck
 
 	<XmlWellFormedCheckerInputValidator
 		name="CheckInputIsXml">
-		<forward name="success" path="InputIsXml"/>
-		<forward name="failure" path="NotXml"/>
+		<Forward name="success" path="InputIsXml"/>
+		<Forward name="failure" path="NotXml"/>
 	</XmlWellFormedCheckerInputValidator>

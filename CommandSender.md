@@ -1,12 +1,10 @@
 a simple example
-<pre>			
-&lt;Pipe 
-    name="Call Sender" 
-    className="org.frankframework.pipes.SenderPipe"
+<pre>
+&lt;SenderPipe
+    name="Call Sender"
 &gt;
-    &lt;Sender 
-        className="org.frankframework.senders.CommandSender" 
+    &lt;CommandSender
         command="whoami"
     /&gt;
-&lt;/Pipe&gt;
+&lt;/SenderPipe&gt;
 </pre>

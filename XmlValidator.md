@@ -20,35 +20,33 @@ After the correct validator has been chosen there should be specified in which w
 
 * **root** With this attribute you specify what the root element is within the input, this can also be comma separated. If root element is not present the validation will fail.
 
-* **throwException** If there is not a forward with the name 'failure' specified in your pipe, this attribute should be used to be able to throw the exeption originating from a validation error. 
+* **throwException** If there is not a forward with the name 'failure' specified in your pipe, this attribute should be used to be able to throw the exeption originating from a validation error.
 
 * **validateFile** When this is set to true the input of the pipe will be assumed to be the name of the file that needs to be validated
 
 # Examples
-The following example uses the schemaLocation which consists of firstly a namespace derived from the xml-schema followed by a space then the actual location of the xml-schema in the classpath, also it uses the root attribute to specify then first element name that needs to be present in the input in order to be able to pass the validation, the use of the attribute throwException makes it possible to use this pipe without specifying a failure forward: 
+The following example uses the schemaLocation which consists of firstly a namespace derived from the xml-schema followed by a space then the actual location of the xml-schema in the classpath, also it uses the root attribute to specify then first element name that needs to be present in the input in order to be able to pass the validation, the use of the attribute throwException makes it possible to use this pipe without specifying a failure forward:
 
-	<pipe
+	<XmlValidatorPipe
 		name="validation"
-		className="nl.nn.adapterframework.pipes.XmlValidator"
 		schemaLocation="http://www.w3.org/2001/XMLSchema testing/xsd/testing.xsd"
 		root="test"
 		throwException="true">
-		<forward name="success" path="EXIT" />
-	</pipe>
+		<Forward name="success" path="EXIT" />
+	</XmlValidatorPipe>
 
  The following example uses the attribute schema, which is a direct path to the xml-schema:
 
-	<pipe
+	<XmlValidatorPipe
 		name="validation"
-		className="nl.nn.adapterframework.pipes.XmlValidator"
 		schema="testing/xsd/testing.xsd"
 		root="test"
 		throwException="true">
-		<forward name="success" path="EXIT" />
-	</pipe>
+		<Forward name="success" path="EXIT" />
+	</XmlValidatorPipe>
 
 
 
- 
+
 
 

@@ -2,20 +2,20 @@
 ### Can be used for creating a message log with the incoming messages
 
 ```
-<receiver name="MyReceiver" 
+<Receiver name="MyReceiver"
 	transactionAttribute="Required">
-	<listener name="MyListener"
-		className="nl.nn.adapterframework.jms.JmsListener"
+	<JmsListener name="MyListener"
+
 		destinationName="${queuename}"
 		jmsRealm="${realm}"
 		lookupDestination="false"/>
-	<messageLog className="nl.nn.adapterframework.jdbc.JdbcTransactionalStorage"
+	<JmsMessageLog
 		jmsRealm="jdbc"
 		slotId="StubResponder/EMSFF"
 		retention="7"/>
-</receiver>
+</Receiver>
 ```
-### Can be used for creating a message log with the outgoing messages 
+### Can be used for creating a message log with the outgoing messages
 ```
 t.b.d.
 ```

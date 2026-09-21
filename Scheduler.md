@@ -6,10 +6,10 @@ Scheduler example:
 						javaListener="NotifyActivityExtractUpdate_1"
 						description="Trigger NotifyActivityExtractUpdate_1 hourly"
 						message="&lt;dummy/&gt;">
-						<locker
+						<Locker
 							objectId="Trigger_NotifyActivityExtractUpdate_1"/>
 		</SendMessageJob>
-	</Scheduler>	
+	</Scheduler>
 
 look here for job information:
 https://frankdoc.frankframework.org/#/All/SendMessageJob

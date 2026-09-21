@@ -1,28 +1,28 @@
 The following is a simple example configuration for using the XmlSwitchPipe:
 
-	<pipe name="switchMode" className="nl.nn.adapterframework.pipes.XmlSwitch"
+	<XmlSwitchPipe name="switchMode"
 		xpathExpression="request/@mode">
-		<forward name="name" path="iterate_name" />
-		<forward name="chain" path="iterate_chain" />
-	</pipe>
+		<Forward name="name" path="iterate_name" />
+		<Forward name="chain" path="iterate_chain" />
+	</XmlSwitchPipe>
 
 
 When you need to use an sessionkey as input and you need a default value so the app won't crash (needed after version 7.7):
 
   ```
-<pipe name="SwitchInsuranceAdministration" className="nl.nn.adapterframework.pipes.XmlSwitch" 
+<XmlSwitchPipe name="SwitchInsuranceAdministration"
 	getInputFromSessionKey="originalMessage"
 	preserveInput="true"
-	xpathExpression="$switchInsuranceInput/GetCollectionDisbursementAccountInformationRequest/insuranceAdministration" 
+	xpathExpression="$switchInsuranceInput/GetCollectionDisbursementAccountInformationRequest/insuranceAdministration"
 	notFoundForwardName="UnknownInsuranceAdministration">
-	<forward name="VP" path="GetPartiesOnAgreement_PB"/>
-	<forward name="VB" path="GetPartiesOnAgreement_IBB"/>
-	<forward name="VG" path="GetPartiesOnAgreement_Schade"/>
-	<param name="switchInsuranceInput" sessionKey="originalMessage" defaultValue="&lt;dummy/&gt;" type="domdoc"/>
- </pipe>
+	<Forward name="VP" path="GetPartiesOnAgreement_PB"/>
+	<Forward name="VB" path="GetPartiesOnAgreement_IBB"/>
+	<Forward name="VG" path="GetPartiesOnAgreement_Schade"/>
+	<Param name="switchInsuranceInput" sessionKey="originalMessage" defaultValue="&lt;dummy/&gt;" type="domdoc"/>
+ </XmlSwitchPipe>
 
 Example with a param as input
-<pre>			
+<pre>
 &lt;XmlSwitchPipe name=&quot;SetAdapterExitCode&quot; preserveInput=&quot;true&quot; xpathExpression=&quot;$ResultCode&quot; notFoundForwardName=&quot;NoCodeFound&quot;&gt;
 	&lt;Param name=&quot;ResultCode&quot; sessionKey=&quot;ResultCode&quot; /&gt;
 	&lt;Forward name=&quot;304&quot; path=&quot;ServerError&quot; /&gt;

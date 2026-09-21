@@ -1,16 +1,4 @@
-# Old DSL
-    <pipe className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe" name="Send_Request">
-       <inputWrapper /> 
-       <inputValidator  /> 
-       <sender  />
-       <outputValidator  />
-       <outputWrapper  />
-       <forward name="success" path="succespath"/>
-       <forward name="failure" path="failurepath"/>
-       <forward name="exception" path="exeptionpath"/>
-    </pipe>
 
-# New DSL
     <SenderPipe name="Send_Request">
         <EsbSoapInputWrapper />
         <EsbSoapInputValidator />

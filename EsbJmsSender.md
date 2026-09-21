@@ -1,5 +1,5 @@
 			<SenderPipe name="SenderPipe">
-				<MessageLog  className="nl.nn.adapterframework.jdbc.JdbcTransactionalStorage"
+				<JdbcMessageLog
 					slotId="${applicationId}/Generic_HandleCase_1" />
 				<EsbSoapInputWrapper
 					cmhVersion="2"

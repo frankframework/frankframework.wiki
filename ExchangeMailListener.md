@@ -1,7 +1,7 @@
 # Examples
 listener:
 
-		<receiver name="ExchangeMail" active="${exchangemail.active}">
+		<Receiver name="ExchangeMail" active="${exchangemail.active}">
 			<ExchangeMailListener
 				url="${exchangemail.url}"
 				mailAddress="${exchangemail.mailAddress}"
@@ -22,7 +22,7 @@ listener:
 				disableMessageBrowsers="${exchangemail.disableMessageBrowsers}"
 				messageType="contents"
 			/>
-		</receiver>
+		</Receiver>
 
 example:
 ```

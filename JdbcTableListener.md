@@ -1,4 +1,4 @@
-example		
+example
 
                 <Receiver transactionAttribute="NotSupported">
 			<JdbcTableListener tableName="MESSAGES"
@@ -14,12 +14,12 @@ example
 
 example with selectCondition:
 
-		<receiver
+		<Receiver
 				transactionAttribute="Required"
 				pollInterval="1"
 				transactionTimeout="30">
-			<listener name="Transacted, No InProcess"
-						className="org.frankframework.jdbc.JdbcTableListener"
+			<JdbcTableListener name="Transacted, No InProcess"
+
 						tableName="IBISTEMP"
 						statusField="TCHAR"
 						timestampField="TTIMESTAMP"
@@ -30,4 +30,4 @@ example with selectCondition:
 						statusValueProcessed="D"
 						statusValueError="E"
 						keyField="tkey"/>
-		</receiver>
+		</Receiver>

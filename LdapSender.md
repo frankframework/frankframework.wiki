@@ -2,13 +2,13 @@
 
 Consider the following configuration example:
 ```
-   <sender
-        className="nl.nn.adapterframework.ldap.LdapSender"
+   <LdapSender
+
         ldapProviderURL="ldap://servername:389/o=ing"
         operation="read"
-        attributesToReturn="givenName,sn,telephoneNumber" >
-     <<param name="entryName" xpathExpression="entryName" />
-   </sender>
+        attributesToReturn="givenName,sn,telephoneNumber">
+     <<Param name="entryName" xpathExpression="entryName" />
+   </LdapSender>
  ```
 
 This may result in the following output:
@@ -32,7 +32,7 @@ This may result in the following output:
         </attributes>
  </ldap>
 ```
-  
+
 
 Search or Read? Read retrieves all the attributes of the specified entry. Search retrieves all the entries of the specified (by entryName) context that have the specified attributes, together with the attributes. If the specified attributes are null or empty all the attributes of all the entries within the specified context are returned. Sample result of a read operation:
 ```
@@ -49,7 +49,7 @@ Search or Read? Read retrieves all the attributes of the specified entry. Search
             <attribute name="givenName" value="Gerrit"/>
         </attributes>
  ```
- 
+
 
 Sample result of a search operation:
 ```

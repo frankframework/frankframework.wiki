@@ -5,14 +5,14 @@ delete a file:
 						  action="delete"
 						  root="${testdata.dir}">
 				  </LocalFileSystemSender>
-				  <forward name="success" path="RemoveZipDirectory"/>
+				  <Forward name="success" path="RemoveZipDirectory"/>
 			</SenderPipe>
 
 
 example with iterator:
 
 			<ForEachChildElementPipe name="IterateActions" ignoreExceptions="true" elementXPathExpression="manageFileSystemREQ/*">
-				<LocalFileSystemSender name="IterateInputAction">                    
+				<LocalFileSystemSender name="IterateInputAction">
 					<Param name="action" xpathExpression="local-name(*)" />
 					<Param name="inputFolder" xpathExpression="*/inputFolder" />
 					<Param name="destination" xpathExpression="*/destination" />

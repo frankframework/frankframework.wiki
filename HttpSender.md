@@ -1,12 +1,12 @@
 The following is a simple example configuration for using the HttpSender:
 
-	<pipe name="LocalHttp">
-		<sender className="nl.nn.adapterframework.http.HttpSender"
+	<Pipe name="LocalHttp">
+		<HttpSender
 			methodType="POST"
 			url="${web.protocol}://${web.host}:${web.port}${web.contextpath}/HttpListener?service=LocalHttpListener"
-			inputMessageParam="request" />
-		<forward name="success" path="EXIT" />
-	</pipe>
+			inputMessageParam="request"/>
+		<Forward name="success" path="EXIT" />
+	</Pipe>
 
 The following is the implementation for wso2 using a bearertoken and resolving the credentials from a vault (for picking up the token) if you want to use a username passwrod to pick up the token delete clientAlias and use clientSecret(pw) and clientId(username):
 
@@ -22,7 +22,7 @@ The following is the implementation for wso2 using a bearertoken and resolving t
 					urlParam="url"
 					methodType="Post"
 					timeout="36000"
-					resultStatusCodeSessionKey="resultCode"	
+					resultStatusCodeSessionKey="resultCode"
 					maxExecuteRetries="3"/>
 				<Param name="url"			sessionKey="postOnboardingUrl" />
 				<Param name="Accept"		value="application/json" />

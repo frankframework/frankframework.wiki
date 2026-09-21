@@ -17,8 +17,8 @@ some examples:
 						query="CALL COUNT_MESSAGES(?, ?)"
 						scalar="true"
 				>
-					<param name="vchar" value="a text" />
-					<param name="number" type="INTEGER" mode="output" />
+					<Param name="vchar" value="a text" />
+					<Param name="number" type="INTEGER" mode="output" />
 				</StoredProcedureQuerySender>
 			</SenderPipe>
 
@@ -32,8 +32,8 @@ some examples:
 					<Param name="output" mode="OUTPUT" type="CHARACTER"/>
 					<Param name="PC_IN" sessionKey="originalMessage"	styleSheetName="Unsubscribe_1/xsl/PC_IN_XML.xsl">
 						<Param name="soapHeader" sessionKey="soapHeader" removeNamespaces="true" type="domdoc"/>
-						<Param name="uuid" pattern="{uuid}"/>	
-					</Param>		
+						<Param name="uuid" pattern="{uuid}"/>
+					</Param>
 				</StoredProcedureQuerySender>
 				<Forward name="success" path="CheckForSuccess"/>
 			</SenderPipe>

@@ -1,13 +1,13 @@
 # Examples
 ```
-   <exits>
-      <exit path="EXIT" state="success" />
-      <exit path="Created" state="error" code="201" empty="true" />
-      <exit path="NotModified" state="error" code="304" empty="true" />
-      <exit path="BadRequest" state="error" code="400" empty="true" />
-      <exit path="NotAuthorized" state="error" code="401" empty="true" />
-      <exit path="NotAllowed" state="error" code="403" empty="true" />
-      <exit path="Teapot" state="success" code="418" />
-      <exit path="ServerError" state="error" code="500" />
-   </exits>
+   <Exits>
+      <Exit name="EXIT" state="SUCCESS" />
+      <Exit name="Created" state="ERROR" code="201" empty="true" />
+      <Exit name="NotModified" state="ERROR" code="304" empty="true" />
+      <Exit name="BadRequest" state="ERROR" code="400" empty="true" />
+      <Exit name="NotAuthorized" state="ERROR" code="401" empty="true" />
+      <Exit name="NotAllowed" state="ERROR" code="403" empty="true" />
+      <Exit name="Teapot" state="SUCCESS" code="418" />
+      <Exit name="ServerError" state="ERROR" code="500" />
+   </Exits>
 ```

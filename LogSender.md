@@ -1,12 +1,10 @@
 ```
-<pipe name="WriteToLog"
-		className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe">
-		<sender className="nl.nn.adapterframework.senders.LogSender"
+<SenderPipe name="WriteToLog">
+		<LogSender
 		logCategory="IDLog"
-                logLevel="WARN"
-     />
-		<forward name="success" path="READY" />
-</pipe>
+                logLevel="WARN"/>
+		<Forward name="success" path="READY" />
+</SenderPipe>
 ```
 ```
 			<SenderPipe name="WriteToLogReceived">

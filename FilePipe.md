@@ -1,9 +1,9 @@
 The following is a simple example configuration for using the FilePipe:
 
-	<pipe name="CreateFile" 
-		className="nl.nn.adapterframework.pipes.FilePipe"
+	<LocalFileSystemPipe name="CreateFile"
+
 		actions="create"
 		directory="${log.dir}"
 		fileName="input.xml">
-		<forward name="success" path="WriteFile" />
-	</pipe>
+		<Forward name="success" path="WriteFile" />
+	</LocalFileSystemPipe>

@@ -6,5 +6,5 @@ Reloads a config:
 				<ReloadSender
 					name="configname"
 				/>
-				<forward name="success" path="READY"/>
+				<Forward name="success" path="READY"/>
 			</SenderPipe>

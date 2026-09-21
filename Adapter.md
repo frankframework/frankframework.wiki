@@ -1,27 +1,26 @@
 a short example adapter:
 
-		<adapter name="LogFFVersion">
+		<Adapter name="LogFFVersion">
 			<Receiver>
-				<JavaListener 	
+				<JavaListener
 					name="LogFFVersion" />
 			</Receiver>
-			<pipeline
+			<Pipeline
 				firstPipe="PutLogLineInSession">
-				<exits>
-					<exit
-						state="success"
+				<Exits>
+					<Exit
+										state="SUCCESS"
 						name="EXIT" />
-					<exit
-						state="error"
+					<Exit
+										state="ERROR"
 						name="ERROR" />
-				</exits>
-				<pipe name="LogVersion"
-					className="nl.nn.adapterframework.pipes.SenderPipe">
-					<sender className="nl.nn.adapterframework.senders.LogSender" 
+				</Exits>
+				<SenderPipe name="LogVersion">
+					<LogSender
 					logCategory="SEC"/>
-					<forward name="success" path="EXIT"/>
-					<forward name="exception" path="ERROR"/>
-				</pipe>
+					<Forward name="success" path="EXIT"/>
+					<Forward name="exception" path="ERROR"/>
+				</SenderPipe>
 
-			</pipeline>
-		</adapter> 	
+			</Pipeline>
+		</Adapter>

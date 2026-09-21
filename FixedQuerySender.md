@@ -1,8 +1,8 @@
 The following is a simple example configuration for using the FixedQuerySender:
 
-	<pipe name="fixedSelect" className="nl.nn.adapterframework.pipes.GenericMessageSendingPipe">
-		<sender className="nl.nn.adapterframework.jdbc.FixedQuerySender" query="SELECT * FROM IBISPROP WHERE VALUE = ?" queryType="select" jmsRealm="jdbc">
-			<param name="value" xpathExpression="request/value" />
-		</sender>
-		<forward name="success" path="EXIT" />
-	</pipe>
+	<SenderPipe name="fixedSelect">
+		<FixedQuerySender  query="SELECT * FROM IBISPROP WHERE VALUE = ?" queryType="select" jmsRealm="jdbc">
+			<Param name="value" xpathExpression="request/value" />
+		</FixedQuerySender>
+		<Forward name="success" path="EXIT" />
+	</SenderPipe>

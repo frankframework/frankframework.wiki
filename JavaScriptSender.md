@@ -10,13 +10,13 @@ The following is a simple example configuration for using the JavascriptSender:
 **Configuration:**
 ```xml
 <Pipe name="Javascript">
-	<Sender className="nl.nn.adapterframework.senders.JavascriptSender"
+	<JavascriptSender
 		jsFileName="JavaScript/JavascriptTest.js"
 		jsFunctionName="f1"
 		engineName="Rhino">
 		<Param name="x" type="INTEGER" sessionKey="originalMessage"/>
 		<Param name="y" type="INTEGER" value="2"/>
-	</Sender>
+	</JavascriptSender>
 	<Forward name="success" path="EXIT" />
 	<Forward name="exception" path="EXIT" />
 </Pipe>
@@ -36,15 +36,15 @@ When using the V8 engine it is also possible to call other senders given in the 
 **Configuration:**
 ```xml
 <Pipe name="JavascriptWithCallback">
-	<Sender className="nl.nn.adapterframework.senders.JavascriptSender"
+	<JavascriptSender
 		jsFileName="JavaScript/JavascriptTest.js"
 		jsFunctionName="f2"
 		engineName="J2V8">
 		<Param name="x" type="INTEGER" sessionKey="originalMessage"/>
 		<Param name="y" type="INTEGER" value="2"/>
 
-		<Sender name="echoFunction" className="nl.nn.adapterframework.senders.EchoSender"/>
-	</Sender>
+		<EchoSender name="echoFunction"/>
+	</JavascriptSender>
 	<Forward name="success" path="EXIT" />
 	<Forward name="exception" path="EXIT" />
  </Pipe>

@@ -6,19 +6,18 @@ if not specified, a non-empty result leads to the 'then'-forward, an empty resul
 
 # Example
 ```
-<pipe name="isParentRelationSet" 
-	className="nl.nn.adapterframework.pipes.XmlIf"
+<IfPipe name="isParentRelationSet"
 	xpathExpression="number(/rows/row) > 0"
 	getInputFromSessionKey="updatedRows"
 	preserveInput="True">
 
-	<forward name="then" path="SetIS_PARENT_RECORD" />
-	<forward name="else" path="EXIT" />
-</pipe>
+	<Forward name="then" path="SetIS_PARENT_RECORD" />
+	<Forward name="else" path="EXIT" />
+</IfPipe>
 ```
 
 * **thenForwardName** When the input matches the expressionValue, the flow will go to the forward name that matches the value of the thenForwardName attribute
-In the following example when input is 
+In the following example when input is
 ```
 <tests>
   <test>hallo</test>
@@ -29,16 +28,15 @@ The path aap will be followed
 
 ```
 
-<pipe name="testpipe" 
-	className="nl.nn.adapterframework.pipes.XmlIf"
+<IfPipe name="testpipe"
 	thenForwardName="aap"
         expressionValue="hallo"
 	xpathExpression="tests/test">
 
-	<forward name="then" path="EXIT" />
-        <forward name="else" path="EXIT" />
-	<forward name="aap" path="EXIT" />
-</pipe>
+	<Forward name="then" path="EXIT" />
+        <Forward name="else" path="EXIT" />
+	<Forward name="aap" path="EXIT" />
+</IfPipe>
 ```
 
-* **xsltVersion** This element defines the version of the xslt compiler, the default is 2. 
+* **xsltVersion** This element defines the version of the xslt compiler, the default is 2.

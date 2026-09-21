@@ -1,8 +1,8 @@
 example
 
-		<receiver name="ImapMail" active="${imapmail.active}">
-			<listener
-				className="org.frankframework.receivers.ImapListener"
+		<Receiver name="ImapMail" active="${imapmail.active}">
+			<ImapListener
+
 				host="${imapmail.host}"
 				port="${imapmail.port}"
 				authAlias="${imapmail.authAlias}"
@@ -16,6 +16,5 @@ example
 				logFolder="${imapmail.logFolder}"
 				createFolders="true"
 				disableMessageBrowsers="${imapmail.disableMessageBrowsers}"
-				messageType="contents"
-			/>
-		</receiver>
+				messageType="contents"/>
+		</Receiver>

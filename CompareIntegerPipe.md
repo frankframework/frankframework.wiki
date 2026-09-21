@@ -1,11 +1,11 @@
 The following is a simple example configuration for using the CompareIntegerPipe:
 ``` xml
 <CompareIntegerPipe name="CompareValues"
-               	    sessionKey1="index" 
-               	    sessionKey2="endIndex">
-	<forward name="lessthan" path="AppendFile" />
-	<forward name="equals" path="AppendTag" />
-	<forward name="greaterthan" path="Echo" />
+                    sessionKey1="index"
+                    sessionKey2="endIndex">
+	<Forward name="lessthan" path="AppendFile" />
+	<Forward name="equals" path="AppendTag" />
+	<Forward name="greaterthan" path="Echo" />
 </CompareIntegerPipe>
 ```
 
@@ -17,7 +17,7 @@ You can also compare values by using parameters. This allows you to use a defaul
 	<Param name="operand1" sessionKey="retryCount" defaultValue="0"/>
 	<Param name="operand2" value="2" />
 	<Forward name="lessthan" path="Path followed when Operand 1 is smaller than Operand2"/>
-	<Forward name="greaterthan" path="Path followed when Operand 1 is greater than Operand2"/>           
+	<Forward name="greaterthan" path="Path followed when Operand 1 is greater than Operand2"/>
 	<Forward name="equals" path="Path followed when Operand 1 is equal to Operand2"/>
 </CompareIntegerPipe>
 ```

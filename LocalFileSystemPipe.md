@@ -243,19 +243,19 @@ The following example will rename a folder using **action** `rename`. It is poss
 The following example will create a .tmp file in earlier version of the framework we used the filepipe with the action create to do this.
 ``` xml
 <XsltPipe name="deliverNoContent"
-	 getInputFromFixedValue="&lt;dummy/&gt;" 
+	 getInputFromFixedValue="&lt;dummy/&gt;"
 	 xpathExpression="''" >
-	<forward name="success" path="CreateTempFile" />
+	<Forward name="success" path="CreateTempFile" />
 </XsltPipe>
 
 <LocalFileSystemPipe name="CreateTempFile"
 	 action="write">
-	<param name="filename" pattern="{uuid}.tmp"/>
-	<forward name="success" path="resolveTempFileName"/>
+	<Param name="filename" pattern="{uuid}.tmp"/>
+	<Forward name="success" path="resolveTempFileName"/>
 </LocalFileSystemPipe>
-					
+
 <PutInSession name="resolveTempFileName">
-	<param name="tempFileName" xpathExpression="/file/@name"/>
-	<forward name="success" path="SelectMaxRecords"/>
+	<Param name="tempFileName" xpathExpression="/file/@name"/>
+	<Forward name="success" path="SelectMaxRecords"/>
 </PutInSession>
 ```

@@ -8,26 +8,40 @@ Every file in this directory which name ends in '.xml' will be read and interpre
 
 E.g.:
 ```xml
-	<adapter name="HelloWorld3" description="Little example">
-		<receiver className="nl.nn.adapterframework.receivers.GenericReceiver" name="HelloWorld3">
-			<listener className="nl.nn.adapterframework.receivers.JavaListener" name="HelloWorld3"/>
-		</receiver>
-		<pipeline firstPipe="HelloWorld3">
-			<exits>
-				<exit path="EXIT" state="success"/>
-			</exits>
-			<pipe name="HelloWorld3" className="nl.nn.adapterframework.pipes.FixedResult" returnString="Hello World">
-				<forward name="success" path="EXIT"/>
-			</pipe>
-		</pipeline>
-	</adapter>
+	<Configuration>
+	<Adapter name="HelloWorld3" description="Little example">
+		<Receiver name="HelloWorld3">
+			<JavaListener  name="HelloWorld3"/>
+		</Receiver>
+		<Pipeline firstPipe="HelloWorld3">
+			<Exits>
+				<Exit name="EXIT" state="SUCCESS"/>
+			</Exits>
+			<FixedResultPipe name="HelloWorld3"  returnString="Hello World">
+				<Forward name="success" path="EXIT"/>
+			</FixedResultPipe>
+		</Pipeline>
+	</Adapter>
+</Configuration>
 ```
 It's also possible to collect a few adapters in a file:
 ```xml
-<ibis>
-  <adapter>
-  </adapter>
-  <adapter>
-   ...
-  </adapter>
-</ibis>
+<Configuration>
+	<Adapter name="FirstAdapter">
+		<Pipeline>
+			<EchoPipe name="FirstPipe"/>
+		</Pipeline>
+	</Adapter>
+	<Adapter name="SecondAdapter">
+		<Pipeline>
+			<EchoPipe name="SecondPipe"/>
+		</Pipeline>
+	</Adapter>
+</Configuration>
+
+It's also possible to collect a few adapters in a file:
+```xml
+<Configuration>
+	<Include ref="Configuration_myconfig1.xml"/>
+	<Include ref="Configuration_myconfig2.xml"/>
+</Configuration>

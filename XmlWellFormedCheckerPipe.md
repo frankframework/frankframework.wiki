@@ -1,9 +1,7 @@
 The following is a simple example configuration for using the XmlWellFormedCheckerPipe:
 
-	<pipe
-		name="CheckInputIsXml"
-		className="nl.nn.adapterframework.pipes.XmlWellFormedChecker"
-		>
-		<forward name="success" path="InputIsXml"/>
-		<forward name="failure" path="NotXml"/>
-	</pipe>
+	<XmlWellFormedCheckerPipe
+		name="CheckInputIsXml">
+		<Forward name="success" path="InputIsXml"/>
+		<Forward name="failure" path="NotXml"/>
+	</XmlWellFormedCheckerPipe>
