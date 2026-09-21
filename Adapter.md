@@ -1,6 +1,6 @@
 a short example adapter:
 <br/>
-`
+```
 <Adapter name="LogFFVersion">
 	<Receiver>
 		<JavaListener name="LogVersion" />
@@ -19,4 +19,4 @@ a short example adapter:
 		</SenderPipe>
 	</Pipeline>
 </Adapter>
-`
+```
