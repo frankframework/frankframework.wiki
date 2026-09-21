@@ -6,7 +6,7 @@ a short example adapter:
 		<JavaListener name="LogVersion" />
 	</Receiver>
 	<Pipeline
-		firstPipe="PutLogLineInSession">
+		firstPipe="LogVersion">
 		<Exits>
 			<Exit name="EXIT" state="SUCCESS"  />
 			<Exit name="ERROR" state="ERROR" />
