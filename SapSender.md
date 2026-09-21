@@ -1,7 +1,7 @@
 SapSender:
 
 			<SapSender name="sapSender">
-				<sender functionName="RFC_GET_SYSTEM_INFO" sapSystemName="default" />
+				<Sender functionName="RFC_GET_SYSTEM_INFO" sapSystemName="default" />
 			</SapSender>
 
 saps systems need to be defined:

@@ -4,16 +4,16 @@ The DB tables which the jobs are stored in looks like this:
 <pre>
 CREATE TABLE IBISSCHEDULES
 (
-  JOBNAME VARCHAR2(256) NOT NULL, 
-  JOBGROUP VARCHAR2(256) NOT NULL, 
-  ADAPTER VARCHAR2(256) NOT NULL, 
-  RECEIVER VARCHAR2(256) NOT NULL, 
-  CRON VARCHAR2(100), 
-  EXECUTIONINTERVAL INTEGER, 
-  MESSAGE CLOB, 
-  LOCKER NUMBER(1) DEFAULT 0 NOT NULL, 
-  LOCK_KEY VARCHAR2(100), 
-  CREATED_ON TIMESTAMP, 
+  JOBNAME VARCHAR2(256) NOT NULL,
+  JOBGROUP VARCHAR2(256) NOT NULL,
+  ADAPTER VARCHAR2(256) NOT NULL,
+  RECEIVER VARCHAR2(256) NOT NULL,
+  CRON VARCHAR2(100),
+  EXECUTIONINTERVAL INTEGER,
+  MESSAGE CLOB,
+  LOCKER NUMBER(1) DEFAULT 0 NOT NULL,
+  LOCK_KEY VARCHAR2(100),
+  CREATED_ON TIMESTAMP,
   BY_USER VARCHAR2(32),
   DESCRIPTION VARCHAR2(255),
   CONSTRAINT PK_IBISSCHEDULES PRIMARY KEY (JOBNAME, JOBGROUP)
@@ -33,7 +33,7 @@ job example(this job schedules the time for reading the inserted jobs from the I
 		<LoadDatabaseSchedulesJob name="test"
 						jobGroup="Adapter1a"
 						cronExpression="0 0 0/1 ? * * *">
-						<locker
+						<Locker
 						objectId="testlock"/>
 		</LoadDatabaseSchedulesJob>
 	</Scheduler>

@@ -1,9 +1,8 @@
-		<receiver 
+		<Receiver
 			name="ApplicationLog" transactionAttribute="Required"
 			numThreads="${numThreadsTibcoFFApplicationLog}">
-			<listener
-				className="nl.nn.adapterframework.extensions.tibco.TibcoLogJmsListener"
+			<TibcoLogJmsListener
 				destinationName="jms/ApplicationLog" useReplyTo="false" jmsRealm="qcf_tibco_esb_ff_log" />
-			<errorStorage className="nl.nn.adapterframework.jdbc.JdbcTransactionalStorage"
+			<JdbcErrorStorage
 				slotId="${instance.name}/ApplicationLog" />
-		</receiver>
+		</Receiver>

@@ -1,8 +1,8 @@
-	<monitor name="Message in Error" type="FUNCTIONAL" destinations="MONITOR_LOG">
-		<trigger className="org.frankframework.monitoring.Alarm" severity="WARNING">
-			<event>Receiver Moved Message to ErrorStorage</event>
-		</trigger>
-		<trigger className="org.frankframework.monitoring.Clearing" severity="WARNING">
-			<event>Receiver Moved Message to ErrorStorage</event>
-		</trigger>
-	</monitor>
+	<Monitor name="Message in Error" type="FUNCTIONAL" destinations="MONITOR_LOG">
+		<AlarmTrigger  severity="WARNING">
+			<Event>Receiver Moved Message to ErrorStorage</Event>
+		</Trigger>
+		<ClearingTrigger  severity="WARNING">
+			<Event>Receiver Moved Message to ErrorStorage</Event>
+		</Trigger>
+	</Monitor>

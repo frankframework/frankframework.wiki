@@ -1,60 +1,58 @@
 example:
 
-			<pipe
-			  name="structured.txt"
-			  className="org.frankframework.batch.StreamTransformerPipe"
-			>
+			<StreamTransformerPipe
+			  name="structured.txt">
 			  <!-- first manager searches for 'start', then writes root tag -->
-			  <manager
+			  <FixedPositionManager
 			    name="rhmRoot"
-			    className="org.frankframework.batch.FixedPositionRecordHandlerManager"
+
 			    endPosition="6"
 			    initial="true">
-			    <flow recordKey="Header" nextRecordHandlerManagerRef="rhmOpenDoc" recordHandlerRef="rhOpenRoot"  resultHandlerRef="result"   />
-			    <flow recordKey="*"  />
-			  </manager>
-			  <recordHandler
+			    <Flow recordKey="Header" nextRecordHandlerManagerRef="rhmOpenDoc" recordHandlerRef="rhOpenRoot"  resultHandlerRef="result"   />
+			    <Flow recordKey="*"  />
+			  </FixedPositionManager>
+			  <RecordTransformerRecordHandler
 			    name="rhOpenRoot"
-			    className="org.frankframework.batch.RecordTransformer"
+
 			    inputFields="6, 1, 10"
 			    outputFields="string(&lt;documents&gt;)"/>
 			  <!-- second manager searches for 'header', then writes open document tag -->
-			  <manager
+			  <FixedPositionManager
 			    name="rhmOpenDoc"
-			    className="org.frankframework.batch.FixedPositionRecordHandlerManager"
+
 			    endPosition="6">
-			    <flow recordKey="docid " nextRecordHandlerManagerRef="rhmBody" recordHandlerRef="rhOpenDoc"  resultHandlerRef="result"   />
-			    <flow recordKey="*"  />
-			  </manager>
-			  <recordHandler
+			    <Flow recordKey="docid " nextRecordHandlerManagerRef="rhmBody" recordHandlerRef="rhOpenDoc"  resultHandlerRef="result"   />
+			    <Flow recordKey="*"  />
+			  </FixedPositionManager>
+			  <RecordTransformerRecordHandler
 			    name="rhOpenDoc"
-			    className="org.frankframework.batch.RecordTransformer"
+
 			    inputFields="6, 1, 10"
 			    outputFields="string(&lt;doc&gt;)"/>
 
 			  <!-- third manager writes body lines, until a start line is found -->
-			  <manager
+			  <FixedPositionManager
 			    name="rhmBody"
-			    className="org.frankframework.batch.FixedPositionRecordHandlerManager"
+
 			    endPosition="6">
-			    <flow recordKey="body  " recordHandlerRef="rhWriteBody"  resultHandlerRef="result"   />
-			    <flow recordKey="*"  />
-			    <flow recordKey="Header" nextRecordHandlerManagerRef="rhmOpenDoc" recordHandlerRef="rhCloseDoc"  resultHandlerRef="result"   />
-			  </manager>
-			  <recordHandler
+			    <Flow recordKey="body  " recordHandlerRef="rhWriteBody"  resultHandlerRef="result"   />
+			    <Flow recordKey="*"  />
+			    <Flow recordKey="Header" nextRecordHandlerManagerRef="rhmOpenDoc" recordHandlerRef="rhCloseDoc"  resultHandlerRef="result"   />
+			  </FixedPositionManager>
+			  <RecordTransformerRecordHandler
 			    name="rhWriteBody"
-			    className="org.frankframework.batch.RecordTransformer"
+
 			    inputFields="6, 1, 10"
 			    outputFields="string(&lt;regel&gt;);incopy(3);string(&lt;/regel&gt;)"/>
-			  <recordHandler
+			  <RecordTransformerRecordHandler
 			    name="rhCloseDoc"
-			    className="org.frankframework.batch.RecordTransformer"
+
 			    inputFields="6, 1, 10"
 			    outputFields="string(&lt;/doc>)"/>
-			  <resultHandler
+			  <Result2StringWriterResultHandler
 			    name="result"
-			    className="org.frankframework.batch.Result2StringWriter"
+
 			    onCloseDocument="&lt;/doc&gt;&lt;/documents&gt;&lt;/document&gt;"/>
-			  <forward name="success" path="READY" />
-			</pipe>
-		</pipeline>
+			  <Forward name="success" path="READY" />
+			</RecordTransformerRecordHandler>
+		</Pipeline>

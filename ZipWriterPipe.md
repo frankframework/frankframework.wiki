@@ -1,5 +1,5 @@
 <pre>
-&lt;ZipWriterPipe
+&lt;IbisLocalSender
 	name=&quot;ZipWriterPipe&quot;
 	action=&quot;open&quot;
 	backwardsCompatibility=&quot;true&quot;&gt;
@@ -9,7 +9,7 @@
 &lt;ZipIteratorPipe
 	name=&quot;Iterate over a zip file and add the content to a new zip archive&quot;
 	getInputFromSessionKey=&quot;stream&quot;&gt;
-	&lt;sender className=&quot;org.frankframework.senders.IbisLocalSender&quot; javaListener=&quot;ibis4test-RecreateZip&quot; &gt;
+	&lt;sender javaListener=&quot;ibis4test-RecreateZip&quot; &gt;
 		&lt;param name=&quot;zipdata&quot; sessionKey=&quot;zipdata&quot; /&gt;
 		&lt;param name=&quot;zipwriterhandle&quot; sessionKey=&quot;zipwriterhandle&quot; /&gt;
 	&lt;/sender&gt;

@@ -1,7 +1,6 @@
 Better have a good reason to use this and not EsbJmsSender
-<pre>	
-&lt;pipe name=&quot;sendTibcoMessage&quot;
-	className=&quot;nl.nn.adapterframework.extensions.tibco.SendTibcoMessage&quot;	&gt;
+<pre>
+&lt;SendTibcoMessagePipe name=&quot;sendTibcoMessage&quot;	&gt;
 	&lt;param name=&quot;url&quot; sessionKey=&quot;esbInfo&quot; xpathExpression=&quot;esbInfo/provUrl&quot; /&gt;
 	&lt;param name=&quot;authAlias&quot; sessionKey=&quot;esbInfo&quot; xpathExpression=&quot;esbInfo/authAlias&quot; /&gt;
 	&lt;param name=&quot;messageProtocol&quot; sessionKey=&quot;esbInfo&quot;

@@ -1,10 +1,9 @@
-<pre>					
-&lt;StreamTransformerPipe
+<pre>
+&lt;RecordXmlTransformerRecordHandler
   name=&quot;pion.csv&quot;&gt;
   &lt;!-- no manager and flow defined, use always first recordhandler and result handler --&gt;
   &lt;recordHandler
 	name=&quot;handleLine&quot;
-	className=&quot;org.frankframework.batch.RecordXmlTransformer&quot;
 	inputSeparator=&quot;~&quot;
 	outputFields=&quot;
 		Naam_BF_PABZ,
@@ -22,9 +21,8 @@
 		ISKeten,
 		ADNPostbusNr&quot;
 	rootTag=&quot;Record&quot;/&gt;
-  &lt;resultHandler
-	name=&quot;result&quot;
-	className=&quot;org.frankframework.batch.Result2StringWriter&quot;/&gt;
+  &lt;Result2StringWriterResultHandler
+	name=&quot;result&quot;/&gt;
   &lt;forward name=&quot;success&quot; path=&quot;READY&quot; /&gt;
 &lt;/StreamTransformerPipe&gt;
 </pre>

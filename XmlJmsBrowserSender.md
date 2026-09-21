@@ -3,7 +3,7 @@
 example (input):
 ```
    <browse>
-      <jmsRealm>qcf</jmsRealm>
+      <JmsRealm>qcf</JmsRealm>
       <destinationName>jms/GetPolicyDetailsRequest</destinationName>
       <destinationType>QUEUE</destinationType>
    </browse>
